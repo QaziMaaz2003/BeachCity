@@ -1,0 +1,4998 @@
+[
+ {
+  "name": "T1019 (T194)",
+  "intro": "A Series 1 sub-compact tractor that aims to give full-size tractor capability with the agility and ease of use of a riding mower. It is positioned for general groundskeeping on residential and small rural properties, with 19 hp and a 499 kg hitch lift capacity.",
+  "features": [
+   "Ergonomic open operator station with flat floor, good visibility and legroom",
+   "High-torque, water-cooled Yanmar diesel engine, Stage V certified for emissions and noise",
+   "Mid-mount linkage accepts mowers up to 54 inches wide, with cutting height adjusted from a console dial while operating",
+   "One-motion easy-open hood; side panel removes without specialized tools",
+   "Fuel tank on the right of the seat with twist-off cap; can be refueled with attachments connected",
+   "Foldable ROPS for storage in low-ceiling garages or sheds",
+   "Dedicated PTO lever adjusts implement RPM while moving; dial raises and lowers implements at a set speed",
+   "2-range hydrostatic transmission (HST) with infinitely variable speed, pedal forward/reverse and power steering",
+   "Front loader, mid-mount and rear hitch linkage points available"
+  ],
+  "images": [
+   "/products/tractors/t1019-t194/0.webp",
+   "/products/tractors/t1019-t194/1.webp",
+   "/products/tractors/t1019-t194/2.webp",
+   "/products/tractors/t1019-t194/3.webp",
+   "/products/tractors/t1019-t194/4.webp",
+   "/products/tractors/t1019-t194/5.webp",
+   "/products/tractors/t1019-t194/6.webp",
+   "/products/tractors/t1019-t194/7.webp",
+   "/products/tractors/t1019-t194/8.webp",
+   "/products/tractors/t1019-t194/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Yanmar 3TNV74F"
+     ],
+     [
+      "Engine power",
+      "19 hp / 14.2 kW"
+     ],
+     [
+      "Rated engine speed",
+      "3000 rpm"
+     ],
+     [
+      "Displacement",
+      "993 cc / 60.6 cu. in."
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "No. of speeds",
+      "2 Range"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Hitch lift capacity",
+      "499 kg / 1100 lb"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO rear",
+      "540 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "25 L / 6.6 gal"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "2394 mm / 94.2 in."
+     ],
+     [
+      "Overall width",
+      "1130 mm / 44.5 in."
+     ],
+     [
+      "Wheelbase",
+      "1350 mm / 53.1 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "2200 mm / 86.6 in."
+     ],
+     [
+      "Min. ground clearance",
+      "210 mm / 8.3 in."
+     ],
+     [
+      "Weight with ROPS",
+      "650 kg / 1433 lb"
+     ],
+     [
+      "Weight with cab",
+      "823 kg / 1814 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "BAR F 16x6.50-8 (6.0-12 4PR)"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "BAR R 24x12.00-12 (9.5-16 6PR)"
+     ]
+    ]
+   }
+  ],
+  "slug": "t1019-t194"
+ },
+ {
+  "name": "T1025 (T255)",
+  "intro": "A Series 1 sub-compact tractor that adds power without giving up maneuverability, pairing a strong Yanmar engine with comfort-focused operator controls. It is marketed for home properties: lawn care, gardening, yard work and small farm tasks.",
+  "features": [
+   "Ergonomic open operator platform with good visibility, easy-reach controls and a fatigue-reducing seat layout",
+   "Water-cooled Yanmar diesel engine with more torque at lower RPM than class competitors; Stage V certified, including noise",
+   "2-range hydrostatic transmission (HST) with power steering for smooth, low-effort operation",
+   "Rear 3-point hitch with strong lift capacity reaching the end ball joint; adjustable rear PTO speed",
+   "Mid-mount linkage supports mowers up to 54 inches wide, with cutting height adjusted from the console while operating",
+   "Foldable ROPS for storage in low-ceiling garages or sheds",
+   "Dedicated PTO lever adjusts implement RPM while moving; dial raises and lowers implements at a set speed",
+   "Infinitely variable pedal-controlled drive speed with powered steering",
+   "Large-volume fuel tank",
+   "Front loader linkage for an optional loader"
+  ],
+  "images": [
+   "/products/tractors/t1025-t255/0.webp",
+   "/products/tractors/t1025-t255/1.webp",
+   "/products/tractors/t1025-t255/2.webp",
+   "/products/tractors/t1025-t255/3.webp",
+   "/products/tractors/t1025-t255/4.webp",
+   "/products/tractors/t1025-t255/5.webp",
+   "/products/tractors/t1025-t255/6.webp",
+   "/products/tractors/t1025-t255/7.webp",
+   "/products/tractors/t1025-t255/8.webp",
+   "/products/tractors/t1025-t255/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Yanmar 3TNV76-UD"
+     ],
+     [
+      "Engine power",
+      "25.3 hp / 18.9 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2800 rpm"
+     ],
+     [
+      "Displacement",
+      "1116 cc / 68.1 cu. in."
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "No. of speeds",
+      "SS: F6 x R2; HST: 2-Range"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Hitch lift capacity",
+      "551 kg / 1214 lb"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO rear",
+      "540 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "22 L / 5.8 gal"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "2668 mm / 100.5 in."
+     ],
+     [
+      "Overall width",
+      "1286 mm / 50.6 in."
+     ],
+     [
+      "Wheelbase",
+      "1460 mm / 57.5 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "2320 mm / 91.3 in."
+     ],
+     [
+      "Min. ground clearance",
+      "240 mm / 9.4 in."
+     ],
+     [
+      "Weight with ROPS",
+      "843 kg / 1858.5 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "6.0-12 4PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "9.5-16 6PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t1025-t255"
+ },
+ {
+  "name": "T2024 (2500)",
+  "intro": "A highly maneuverable Series 2 sub-compact tractor for hobbyists and groundskeepers, combining the convenience of a ride-on mower with the capabilities of a full-size tractor. It offers 24 hp and a 512 kg hitch lift capacity.",
+  "features": [
+   "Eco-friendly 3-cylinder Stage V TYM engine, naturally aspirated and designed and built by TYM",
+   "Four-wheel drive as standard for higher work efficiency",
+   "HST cruise control sets and maintains engine RPM regardless of load",
+   "High-visibility instrument panel showing speed, fuel and tractor status",
+   "Foldable ROPS for storage in low-ceiling structures",
+   "High ground clearance for rocky or uneven terrain",
+   "New iconic hood and comfortable suspension seat",
+   "Ergonomic lever and responsive forward/reverse HST (2500H)",
+   "PTO lever; optional 2-port rear hydraulic control",
+   "Front loader, mid-mount and rear hitch linkage points"
+  ],
+  "images": [
+   "/products/tractors/t2024-2500/0.webp",
+   "/products/tractors/t2024-2500/1.webp",
+   "/products/tractors/t2024-2500/2.webp",
+   "/products/tractors/t2024-2500/3.webp",
+   "/products/tractors/t2024-2500/4.webp",
+   "/products/tractors/t2024-2500/5.webp",
+   "/products/tractors/t2024-2500/6.webp",
+   "/products/tractors/t2024-2500/7.webp",
+   "/products/tractors/t2024-2500/8.webp",
+   "/products/tractors/t2024-2500/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T1100N2"
+     ],
+     [
+      "Engine power",
+      "24 hp / 18 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2800 rpm"
+     ],
+     [
+      "Displacement",
+      "1175 cc / 71.7 cu. in."
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "No. of speeds",
+      "2500R: F6 x R2; 2500H: 2 Range"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Hitch lift capacity",
+      "512 kg / 1129 lb"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO rear",
+      "Rear: 540/1000 rpm; Mid: 2500 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "23 L / 6.0 gal"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3055 mm / 120.3 in."
+     ],
+     [
+      "Overall width",
+      "1321 mm / 52.0 in."
+     ],
+     [
+      "Wheelbase",
+      "1502 mm / 59.1 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "F-ROPS: 2058 mm / 81.0 in.; ROPS: 2253 mm / 88.7 in."
+     ],
+     [
+      "Min. ground clearance",
+      "F-ROPS & ROPS: 375 mm / 14.8 in.; Cab: 375 mm / 14.8 in."
+     ],
+     [
+      "Weight with ROPS",
+      "F-ROPS: 924 kg / 2037 lb; ROPS: 888 kg / 1958 lb"
+     ],
+     [
+      "Weight with cab",
+      "2500R: 1035 kg / 2281.8 lb; 2500H: 1019 kg / 2246.5 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 6-12 4PR; 2: 6-12 4PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 9.5-16 6PR; 2: 9.5-18 8PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t2024-2500"
+ },
+ {
+  "name": "T2026 (2500L)",
+  "intro": "The longer Series 2 sub-compact tractor, a highly maneuverable machine for hobbyists and groundskeepers that combines ride-on mower convenience with full-size tractor capability. It offers 24 hp and a 512 kg hitch lift capacity.",
+  "features": [
+   "Eco-friendly 3-cylinder Stage V TYM engine, naturally aspirated, focused on fuel efficiency and reliability",
+   "Four-wheel drive as standard for challenging environments",
+   "HST cruise control sets and maintains engine RPM regardless of load",
+   "High-visibility instrument panel showing speed, fuel and tractor status",
+   "Foldable ROPS for storage in garages, sheds and low-ceiling structures",
+   "High ground clearance for rocky or uneven terrain",
+   "New iconic hood and ergonomic lever",
+   "Sub shift with 3 ranges and responsive forward/reverse HST (2500HL)",
+   "PTO lever and PTO switch; optional 2-port rear hydraulic control",
+   "Front loader, mid-mount and rear hitch linkage points"
+  ],
+  "images": [
+   "/products/tractors/t2024-2500/0.webp",
+   "/products/tractors/t2026-2500l/1.webp",
+   "/products/tractors/t2024-2500/2.webp",
+   "/products/tractors/t2026-2500l/3.webp",
+   "/products/tractors/t2024-2500/4.webp",
+   "/products/tractors/t2024-2500/5.webp",
+   "/products/tractors/t2024-2500/6.webp",
+   "/products/tractors/t2024-2500/7.webp",
+   "/products/tractors/t2024-2500/8.webp",
+   "/products/tractors/t2024-2500/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T1100N2"
+     ],
+     [
+      "Engine power",
+      "24 hp / 18 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2800 rpm"
+     ],
+     [
+      "Displacement",
+      "1175 cc / 71.7 cu. in."
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "No. of speeds",
+      "2500L: F6 x R2 / F9 x R3; 2500HL: 2 Range / 3 Range"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Hitch lift capacity",
+      "512 kg / 1129 lb"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO rear",
+      "Rear: 540/1000 rpm; Mid: 2500 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "23 L / 6.0 gal"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3124 mm / 123 in."
+     ],
+     [
+      "Overall width",
+      "1419 mm / 55.9 in."
+     ],
+     [
+      "Wheelbase",
+      "1672 mm / 65.8 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "F-ROPS: 2102 mm / 82.8 in.; ROPS: 2330 mm / 91.7 in."
+     ],
+     [
+      "Min. ground clearance",
+      "417 mm / 16.4 in."
+     ],
+     [
+      "Weight with ROPS",
+      "1: F-ROPS 1022 kg / ROPS 988 kg; 2: F-ROPS 985 kg / ROPS 962 kg"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 6-12 4PR; 2: 6-12 4PR; 3: 7-16 6PR; 4: 200/70R16"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 9.5-16 6PR; 2: 9.5-18 8PR; 3: 11.2-20 8PR; 4: 320/70R20"
+     ]
+    ]
+   }
+  ],
+  "slug": "t2026-2500l"
+ },
+ {
+  "name": "T2025P (T25)",
+  "intro": "A Series 2 sub-compact tractor listed as the T25, with 24.7 hp from a Yanmar engine. The series is built for demanding tasks in a compact frame, with a front-end loader for moving material and a rear hitch for tow-behind attachments.",
+  "features": [
+   "Stage V certified engine",
+   "Ergonomically configured operator platform",
+   "Mid-mount mower and rear hitch linkages support multiple attachments",
+   "Front-end loader compatibility for moving material",
+   "Enhanced performance while maintaining a compact frame"
+  ],
+  "images": [
+   "/products/tractors/t2025p-t25/0.webp",
+   "/products/tractors/t2025p-t25/1.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Yanmar 3TNV80F-NXD"
+     ],
+     [
+      "Engine power",
+      "24.7 hp / 18.4 kW"
+     ],
+     [
+      "Rated engine speed",
+      "3000 rpm"
+     ],
+     [
+      "Displacement",
+      "1267 cc / 77.3 cu. in."
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "No. of speeds",
+      "Infinite 2-Range"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Hitch lift capacity",
+      "703.6 kg / 1551.2 lb"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO rear",
+      "540 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "25 L / 6.6 gal"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "2829 mm / 111.4 in."
+     ],
+     [
+      "Overall width",
+      "1384 mm / 54.5 in."
+     ],
+     [
+      "Wheelbase",
+      "1550 mm / 61 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "2505 mm / 98.6 in."
+     ],
+     [
+      "Min. ground clearance",
+      "267 mm / 10.5 in."
+     ],
+     [
+      "Weight with ROPS",
+      "1100 kg / 2425 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "6-12 4PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "9.5-20 6PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t2025p-t25"
+ },
+ {
+  "name": "T3025 (F25)",
+  "intro": "A mid-sized compact tractor from Series 3 with a 24.5 hp TYM engine, built to be durable and efficient across applications of varying intensity. Available with Synchro-Shuttle or Hydro-Max HST transmission, a suspension seat and optional LED work lights.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V naturally aspirated engine",
+   "Tilt steering wheel for adjustable driving position",
+   "PTO on/off switch for safe attachment operation",
+   "Optional full front and rear LED work lights",
+   "Differential lock with easy-reach levers and 52 º turning angle",
+   "Water-separating fuel filter to protect the engine",
+   "New iconic hood",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Responsive forward/reverse HST",
+   "High-capacity fuel tank",
+   "High visibility instrument panel"
+  ],
+  "images": [
+   "/products/tractors/t3025-f25/0.webp",
+   "/products/tractors/t3025-f25/1.webp",
+   "/products/tractors/t3025-f25/2.webp",
+   "/products/tractors/t3025-f25/3.webp",
+   "/products/tractors/t3025-f25/4.webp",
+   "/products/tractors/t3025-f25/5.webp",
+   "/products/tractors/t3025-f25/6.webp",
+   "/products/tractors/t3025-f25/7.webp",
+   "/products/tractors/t3025-f25/8.webp",
+   "/products/tractors/t3025-f25/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T1700N6"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "24.5 hp | 18.3 kW"
+     ],
+     [
+      "PTO power",
+      "25.9 hp | 19.4 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2100 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "3"
+     ],
+     [
+      "Displacement",
+      "1715 cc | 104.7 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle"
+     ],
+     [
+      "No. of speeds",
+      "SS: F12 x R12; HST: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "SS: 25.2 km/h | 15.7 mph; HST: 24.9 km/h | 15.5 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "29.3 L/min | 7.7 gpm"
+     ],
+     [
+      "Steering flow",
+      "15.8 L/min | 4.2 gpm"
+     ],
+     [
+      "Total flow",
+      "45.1 L/min | 11.9 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1500 kg | 3306 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "757 kg | 1668 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "2/2"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "30 L | 7.9 gal"
+     ],
+     [
+      "Coolant",
+      "5 L | 5.3 qt"
+     ],
+     [
+      "Crankcase",
+      "4.5 L | 4.7 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "34 L | 8.98 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L | 6.8 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3380 mm | 133.1 in."
+     ],
+     [
+      "Overall width",
+      "1626 mm | 64.02 in."
+     ],
+     [
+      "Wheelbase",
+      "1670 mm | 65.7 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "2515 mm | 99.02 in."
+     ],
+     [
+      "Min. ground clearance",
+      "443.5 mm | 17.46 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2550 mm | 100.4 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2920 mm | 115 in."
+     ],
+     [
+      "Weight with ROPS",
+      "1431 kg | 3154.8 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 7-16 6PR; 2: 8-16 4PR; 3: 280/70R16; 4: 215/70R16"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 11.2-24 8PR; 2: 12.4-24 6PR; 3: 380/85R24; 4: 44x18-20"
+     ],
+     [
+      "R3 Turf - Front",
+      "1: 215/70R16; 2: 260/70R16; 3: 27x8.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "1: 11.2-24 8PR; 2: 420/70R24; 3: 41x14-20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 10-16.5; 2: 240/70R16; 3: 240/70R16; 4: 240/70R16; 5: 200/70R16"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 420/70R24; 2: 320/70R24; 3: 340/85R24; 4: 360/70R24; 5: 300/80R24"
+     ]
+    ]
+   }
+  ],
+  "slug": "t3025-f25"
+ },
+ {
+  "name": "T3035 (F36)",
+  "intro": "A compact tractor that balances agility and strength for jobs of all sizes, powered by a 34.7 hp 4-cylinder Stage V engine. Transmission, tires and implements can be customized, with HST or Synchro-Shuttle options.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V naturally aspirated engine",
+   "Tilt steering wheel for adjustable driving position",
+   "PTO on/off switch for safe attachment operation",
+   "Optional full front and rear LED work lights",
+   "Differential lock with easy-reach levers and 52 º turning angle",
+   "Water-separating fuel filter to protect the engine",
+   "New iconic hood",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Responsive forward/reverse HST",
+   "High-capacity fuel tank",
+   "High visibility instrument panel"
+  ],
+  "images": [
+   "/products/tractors/t3025-f25/0.webp",
+   "/products/tractors/t3025-f25/1.webp",
+   "/products/tractors/t3025-f25/2.webp",
+   "/products/tractors/t3025-f25/3.webp",
+   "/products/tractors/t3025-f25/4.webp",
+   "/products/tractors/t3025-f25/5.webp",
+   "/products/tractors/t3025-f25/6.webp",
+   "/products/tractors/t3025-f25/7.webp",
+   "/products/tractors/t3025-f25/8.webp",
+   "/products/tractors/t3025-f25/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T1700N6"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "34.7 hp | 26 kW"
+     ],
+     [
+      "PTO power",
+      "29.3 hp | 22 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "3"
+     ],
+     [
+      "Displacement",
+      "1715 cc | 104.7 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "F36RN: Synchro-shuttle; F36HN: HST"
+     ],
+     [
+      "No. of speeds",
+      "F36RN: F12 x R12; F36HN: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "F36RN: 28.7 km/h | 17.8 mph; F36HN: 28.4 km/h | 17.6 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate | N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "29.3 L/min | 7.7 gpm"
+     ],
+     [
+      "Steering flow",
+      "15.8 L/min | 4.2 gpm"
+     ],
+     [
+      "Total flow",
+      "45.1 L/min | 11.9 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1500 kg | 3306 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "757 kg | 1668 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "2/2"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "30 L | 7.9 gal"
+     ],
+     [
+      "Coolant",
+      "5 L | 5.3 qt"
+     ],
+     [
+      "Crankcase",
+      "4.5 L | 4.7 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "9 gal / 34 L | 9.8 gal | 37 L"
+     ],
+     [
+      "Front axle",
+      "6.4 L | 6.8 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3380 mm | 133.1 in."
+     ],
+     [
+      "Overall width",
+      "1491 mm | 58.70 in."
+     ],
+     [
+      "Wheelbase",
+      "1670 mm | 65.7 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "Front-ROPS: 2462 mm | 96.93 in.; ROPS: 2515 mm | 99.02 in."
+     ],
+     [
+      "Min. ground clearance",
+      "443.5 mm | 17.46 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2550 mm | 100.4 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2920 mm | 115 in."
+     ],
+     [
+      "Weight with ROPS",
+      "F36RN; Front-ROPS: 1531 kg | 3375lb; ROPS: 1519 kg | 3349lb; F36HN; Front-ROPS: 1522 kg | 3355 lb; ROPS: 1510 kg | 3329 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 7-16 6PR; 2: 8-16 4PR; 3: 280/70R16; 4: 215/70R16"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 11.2-24 8PR; 2: 12.4-24 6PR; 3: 380/85R24; 4: 44x18-20"
+     ],
+     [
+      "R3 Turf - Front",
+      "1: 215/70R16; 2: 260/70R16; 3: 27x8.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "1: 11.2-24 8PR; 2: 420/70R24; 3: 41x14-20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 10-16.5; 2: 240/70R16; 3: 240/70R16; 4: 240/70R16; 5: 200/70R16"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 420/70R24; 2: 320/70R24; 3: 340/85R24; 4: 360/70R24; 5: 300/80R24"
+     ]
+    ]
+   }
+  ],
+  "slug": "t3035-f36"
+ },
+ {
+  "name": "T3035 (F36C)",
+  "intro": "The cab version of the F36, with a 34.7 hp 4-cylinder Stage V engine and HST or Synchro-Shuttle transmission. It adds a spacious ergonomic cab with suspension seat and cruise control for comfort and safety.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V naturally aspirated engine",
+   "Tilt steering wheel for adjustable driving position",
+   "Cruise control (HST) holds a set engine rpm regardless of load",
+   "Optional full front and rear LED work lights",
+   "Two sets of rear remote valves, implement lowering speed dial and draft control levers",
+   "Water-separating fuel filter to protect the engine",
+   "New iconic hood",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Highly responsive forward and reverse HST",
+   "High-capacity fuel tank",
+   "Front-end loader joystick lever"
+  ],
+  "images": [
+   "/products/tractors/t3035-f36c/0.webp",
+   "/products/tractors/t3035-f36c/1.webp",
+   "/products/tractors/t3035-f36c/2.webp",
+   "/products/tractors/t3035-f36c/3.webp",
+   "/products/tractors/t3035-f36c/4.webp",
+   "/products/tractors/t3035-f36c/5.webp",
+   "/products/tractors/t3035-f36c/6.webp",
+   "/products/tractors/t3035-f36c/7.webp",
+   "/products/tractors/t3035-f36c/8.webp",
+   "/products/tractors/t3035-f36c/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T1700N6"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "34.7 hp | 26 kW"
+     ],
+     [
+      "PTO power",
+      "29.3 hp | 22 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "3"
+     ],
+     [
+      "Displacement",
+      "1715 cc | 104.7 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "F36CN: Synchro-shuttle; F36CHN: HST"
+     ],
+     [
+      "No. of speeds",
+      "F36C: F12 x R12; F36CHN: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "F36C: 26.8 km/h | 16.7 mph; F36CHN: 27.2 km/h | 16.9 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate | N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "29.3 L/min | 7.7 gpm"
+     ],
+     [
+      "Steering flow",
+      "15.8 L/min | 4.2 gpm"
+     ],
+     [
+      "Total flow",
+      "45.1 L/min | 11.9 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1500 kg | 3306 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "757 kg | 1669 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4/4"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "30 L | 7.9 gal"
+     ],
+     [
+      "Coolant",
+      "5 L | 5.3 qt"
+     ],
+     [
+      "Crankcase",
+      "4.5 L | 4.7 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "F36CN: 34 L | 9 gal; F36CHN: 37 L | 9.8 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L | 6.8 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3380 mm | 133.1 in."
+     ],
+     [
+      "Overall width",
+      "1477 mm | 58.15 in."
+     ],
+     [
+      "Wheelbase",
+      "1670 mm | 65.7 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2255 mm | 88.78 in."
+     ],
+     [
+      "Min. ground clearance",
+      "443.5 mm | 17.46 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2550 mm | 100.4 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2920 mm | 115 in."
+     ],
+     [
+      "Weight with cab",
+      "F36CN: 1570 kg | 3461.2 lb; F36CHN: 1550 kg | 3417.2 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "7-16, 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "11.2-24, 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "27x8.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "41x14.00-20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 215/70R16; 2: 240/70R16; 3: 200/70R16"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 11.2-24, 8PR; 2: 320/70R24; 3: 300/80R24"
+     ]
+    ]
+   }
+  ],
+  "slug": "t3035-f36c"
+ },
+ {
+  "name": "T3039 (T395)",
+  "intro": "A compact tractor with a 36.9 hp water-cooled Yanmar diesel, made for tight spaces such as greenhouses, orchards and barns. It offers hydrostatic drive, strong lift capability and a choice of foldable ROPS or heated cab for light-to-medium duty year-round work.",
+  "features": [
+   "High-torque water-cooled Japanese Yanmar diesel engine, Stage V certified",
+   "Dual filter air cleaner for longer engine life",
+   "Cast-iron rear components for sturdier attachment connections",
+   "One-motion opening hood and tool-free side panel for easy maintenance",
+   "3-point hitch with strong lift capacity and rear PTO rpm control",
+   "Hydrostatic (HST) drive with infinitely variable speed",
+   "Optional loader with high lift capacity",
+   "PTO on/off switch",
+   "Cruise control",
+   "Foldable ROPS",
+   "Joystick control for front-end loader"
+  ],
+  "images": [
+   "/products/tractors/t3039-t395/0.webp",
+   "/products/tractors/t3039-t395/1.webp",
+   "/products/tractors/t3039-t395/2.webp",
+   "/products/tractors/t3039-t395/3.webp",
+   "/products/tractors/t3039-t395/4.webp",
+   "/products/tractors/t3039-t395/5.webp",
+   "/products/tractors/t3039-t395/6.webp",
+   "/products/tractors/t3039-t395/7.webp",
+   "/products/tractors/t3039-t395/8.webp",
+   "/products/tractors/t3039-t395/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Yanmar 3TNV88C-D"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "36.9 hp | 27.5 kW"
+     ],
+     [
+      "PTO power",
+      "Mechanical: 29.5hp | 22.1 kW; HST: 28hp | 21 kW"
+     ],
+     [
+      "Rated engine speed",
+      "3000 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "3"
+     ],
+     [
+      "Displacement",
+      "1642 cc | 100.2 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dual dry"
+     ],
+     [
+      "Alternator",
+      "12V, 55A"
+     ],
+     [
+      "Fuel system",
+      "CRDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle / HST"
+     ],
+     [
+      "No. of speeds",
+      "SS: F12 x R12; HST: 3-range"
+     ],
+     [
+      "Max. traveling speed",
+      "Mechanical: 24.2 km/h | 15 mph; HST: 27 km/h | 18 mph"
+     ],
+     [
+      "Brakes",
+      "Wet disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "23.2 L/min | 6.1 gpm"
+     ],
+     [
+      "Steering flow",
+      "16.7 L/min | 4.4 gpm"
+     ],
+     [
+      "Total flow",
+      "39.9 L/min | 10.5 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1197 kg | 2639 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "707 kg | 1558 lb"
+     ],
+     [
+      "Lift control type",
+      "Position"
+     ],
+     [
+      "No. of standard remote valves",
+      "Mechanical: 2 / HST: 1"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "34 L | 9.0 gal"
+     ],
+     [
+      "Coolant",
+      "7 L | 7.4 qt"
+     ],
+     [
+      "Crankcase",
+      "5.7 L | 6 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "32.2 L | 8.5 gal"
+     ],
+     [
+      "Front axle",
+      "8.2 L | 8.7 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "Front-ROPS; Mechanical: 3310 mm | 130.3 in.; HST: 3290 mm | 129.5 in.; Cab; Mechanical: 3360 mm | 132.3 in.; HST: 3340 mm | 131.5 in."
+     ],
+     [
+      "Overall width",
+      "1715 mm | 67.5 in."
+     ],
+     [
+      "Wheelbase",
+      "Front-ROPS; Mechanical: 1640 mm | 64.6 in.; HST: 1680 mm | 64.1 in.; Cab; Mechanical: 1700 mm | 66.9 in.; HST: 1680 mm | 64.1 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "Front-ROPS: 2200 mm | 86.6 in.; ROPS: 2440 mm | 96.1 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2350 mm | 92.5 in."
+     ],
+     [
+      "Min. ground clearance",
+      "270 mm | 10.6 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2400 mm | 94.4 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2950 mm | 116 in."
+     ],
+     [
+      "Weight with ROPS",
+      "F-ROPS: 1465 kg | 3229.8 lb; ROPS: 1494 kg | 3293.7 lb"
+     ],
+     [
+      "Weight with cab",
+      "1650 kg | 3637.6 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "8.0-16 4PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "12.4-24 6PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "27x10.50-15 4PR"
+     ],
+     [
+      "R3 Turf - Rear",
+      "41x14.00-20 4PR"
+     ],
+     [
+      "R4 Industrial - Front",
+      "27x10.5-15 8PR"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "12.5-20 10PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t3039-t395"
+ },
+ {
+  "name": "T3047 (T475)",
+  "intro": "The premium Series 3 tractor, with a 45.3 hp Stage V TYM engine that needs no DPF filter. It combines Hydro-Max HST with auto throttle, an adjustable flip seat and ergonomic controls, with an optional enclosed cab for all-season use.",
+  "features": [
+   "4-cylinder Stage V TYM diesel with utility-tractor-class output in a sub-compact-size body",
+   "External position lever near the 3-point hitch for adjusting rear attachments",
+   "PTO lever and dial control implement rpm and lowering speed while moving",
+   "One-motion opening hood and tool-free side panel for easy maintenance",
+   "3-point hitch with strong lift capacity and rear PTO rpm control",
+   "High-capacity fuel tank for long working periods",
+   "Auto throttle",
+   "Auto PTO lever",
+   "Cruise control",
+   "Foldable ROPS",
+   "Single rear-implement control",
+   "Shuttle transmission"
+  ],
+  "images": [
+   "/products/tractors/t3047-t475/0.webp",
+   "/products/tractors/t3047-t475/1.webp",
+   "/products/tractors/t3047-t475/2.webp",
+   "/products/tractors/t3047-t475/3.webp",
+   "/products/tractors/t3047-t475/4.webp",
+   "/products/tractors/t3047-t475/5.webp",
+   "/products/tractors/t3047-t475/6.webp",
+   "/products/tractors/t3047-t475/7.webp",
+   "/products/tractors/t3047-t475/8.webp",
+   "/products/tractors/t3047-t475/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300N3"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "45.3 hp | 34 kW"
+     ],
+     [
+      "PTO power",
+      "Mechanical: 37.6 hp | 28.2 kW; HST: 34 hp | 25.5 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2287 cc | 139.5 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dual dry"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "IDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle / HST"
+     ],
+     [
+      "No. of speeds",
+      "SS: F12 x R12; HST: 3-range"
+     ],
+     [
+      "Max. traveling speed",
+      "Mechanical: 21.0km/h | 13.0mph; HST: 27.5km/h | 17.1mph"
+     ],
+     [
+      "Brakes",
+      "Wet disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "29 L/min | 7.7 gpm"
+     ],
+     [
+      "Steering flow",
+      "16.1 L/min | 4.3 gpm"
+     ],
+     [
+      "Total flow",
+      "45.1 L/min | 11.9 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1220 kg | 2689.6 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "673 kg | 1764 lb"
+     ],
+     [
+      "Lift control type",
+      "Position"
+     ],
+     [
+      "No. of standard remote valves",
+      "1"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "34 L | 9.0 gal"
+     ],
+     [
+      "Coolant",
+      "6.5 L | 6.9 qt"
+     ],
+     [
+      "Crankcase",
+      "6.4 L | 6.8 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "32.2 L | 8.5 gal"
+     ],
+     [
+      "Front axle",
+      "2.1 L | 2.2 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "ROPS: 3400 mm | 133.9 in.; Cab: 3450 mm | 134.6 in."
+     ],
+     [
+      "Overall width",
+      "1440 mm | 56.7 in."
+     ],
+     [
+      "Wheelbase",
+      "Mechanical: 1770 mm | 69.7 in.; HST: 1750 mm | 68.9 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "2440 mm | 96.1 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2350 mm | 92.5 in."
+     ],
+     [
+      "Min. ground clearance",
+      "315 mm | 12.4 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "ROPS: 2710 mm | 106.7 in.; Cab: 2680 mm | 105.5 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "ROPS: 2985 mm | 117.5 in.; Cab: 2950 mm | 116.1 in."
+     ],
+     [
+      "Weight with ROPS",
+      "1565 kg | 3450.2 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "8.0-16 4PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "12.4-24 6PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "27x10.50-15 4PR"
+     ],
+     [
+      "R3 Turf - Rear",
+      "41x14.00-20 4PR"
+     ],
+     [
+      "R4 Industrial - Front",
+      "27x10.5-15 8PR"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "12.5-20 10PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t3047-t475"
+ },
+ {
+  "name": "T3048 (F50)",
+  "intro": "A compact tractor with a 48 hp 4-cylinder engine, tuned for ambitious projects and available with HST or Synchro-Shuttle transmission. High ground clearance suits rocky or uneven terrain, and transmission, LED lights and tires are optional.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V naturally aspirated engine",
+   "Tilt steering wheel for adjustable driving position",
+   "PTO on/off switch for safe attachment operation",
+   "Optional full front and rear LED work lights",
+   "Differential lock with easy-reach levers and 52 º turning angle",
+   "Water-separating fuel filter to protect the engine",
+   "New iconic hood",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Responsive forward/reverse HST",
+   "High-capacity fuel tank",
+   "High visibility instrument panel"
+  ],
+  "images": [
+   "/products/tractors/t3025-f25/0.webp",
+   "/products/tractors/t3025-f25/1.webp",
+   "/products/tractors/t3025-f25/2.webp",
+   "/products/tractors/t3025-f25/3.webp",
+   "/products/tractors/t3025-f25/4.webp",
+   "/products/tractors/t3025-f25/5.webp",
+   "/products/tractors/t3025-f25/6.webp",
+   "/products/tractors/t3025-f25/7.webp",
+   "/products/tractors/t3025-f25/8.webp",
+   "/products/tractors/t3025-f25/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300N2"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "48 hp | 36 kW"
+     ],
+     [
+      "PTO power",
+      "40 hp | 29.8 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2287 cc | 139.5 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "F50RN: Synchro-shuttle; F50HN: HST"
+     ],
+     [
+      "No. of speeds",
+      "F50RN: F12 x R12; F50HN: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "F50RN: 28.7 km/h | 17.8 mph; F50HN: 28.4 km/h | 17.6 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate | N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "43.2 L/min | 11.4 gpm"
+     ],
+     [
+      "Steering flow",
+      "19.4 L/min | 5.2 gpm"
+     ],
+     [
+      "Total flow",
+      "62.6 L/min | 16.5 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1500 kg | 3306 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "757 kg | 1671 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "2/2"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "30 L | 7.9 gal"
+     ],
+     [
+      "Coolant",
+      "5.5 L | 1.4 qt"
+     ],
+     [
+      "Crankcase",
+      "4.5 L | 4.7 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "F50RN: 34 L | 9 gal; F50HN: 37 L | 9.8 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L | 6.8 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3380 mm | 133.1 in."
+     ],
+     [
+      "Overall width",
+      "1491 mm | 58.70 in."
+     ],
+     [
+      "Wheelbase",
+      "1670 mm | 65.7 in."
+     ],
+     [
+      "Height to top of ROPS",
+      "Front-ROPS: 2462 mm | 96.93 in.; ROPS: 2515 mm | 99.02 in."
+     ],
+     [
+      "Min. ground clearance",
+      "443.5 mm | 17.46 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2550 mm | 100.4 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2920 mm | 115 in."
+     ],
+     [
+      "Weight with ROPS",
+      "F50RN; Front-ROPS: 1560 kg | 3439 lb; ROPS: 1548 kg | 3413 lb; F50HN; Front-ROPS: 1551 kg | 3419 lb; ROPS: 1539 kg | 3393 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 7-16 6PR; 2: 8-16 4PR; 3: 280/70R16; 4: 215/70R16"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 11.2-24 8PR; 2: 12.4-24 6PR; 3: 380/85R24; 4: 44x18-20"
+     ],
+     [
+      "R3 Turf - Front",
+      "1: 215/70R16; 2: 260/70R16; 3: 27x8.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "1: 11.2-24 8PR; 2: 420/70R24; 3: 41x14-20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 10-16.5; 2: 240/70R16; 3: 240/70R16; 4: 240/70R16; 5: 200/70R16"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 420/70R24; 2: 320/70R24; 3: 340/85R24; 4: 360/70R24; 5: 300/80R24"
+     ]
+    ]
+   }
+  ],
+  "slug": "t3048-f50"
+ },
+ {
+  "name": "T3048 (F50C)",
+  "intro": "The cab version of the F50, with a 48 hp 4-cylinder engine and HST or Synchro-Shuttle transmission. It features an ergonomic cab with suspension seat, cruise control and two sets of rear remote valves.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V naturally aspirated engine",
+   "Tilt steering wheel for adjustable driving position",
+   "Cruise control (HST) holds a set engine rpm regardless of load",
+   "Optional full front and rear LED work lights",
+   "Two sets of rear remote valves, implement lowering speed dial and draft control levers",
+   "Water-separating fuel filter to protect the engine",
+   "New iconic hood",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Highly responsive forward and reverse HST",
+   "High-capacity fuel tank",
+   "Front-end loader joystick lever"
+  ],
+  "images": [
+   "/products/tractors/t3035-f36c/0.webp",
+   "/products/tractors/t3035-f36c/1.webp",
+   "/products/tractors/t3035-f36c/2.webp",
+   "/products/tractors/t3035-f36c/3.webp",
+   "/products/tractors/t3035-f36c/4.webp",
+   "/products/tractors/t3035-f36c/5.webp",
+   "/products/tractors/t3035-f36c/6.webp",
+   "/products/tractors/t3035-f36c/7.webp",
+   "/products/tractors/t3035-f36c/8.webp",
+   "/products/tractors/t3035-f36c/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300N2"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "48 hp | 36 kW"
+     ],
+     [
+      "PTO power",
+      "40 hp | 29.8 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2287 cc | 139.5 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "F50CN: Synchro-shuttle; F50CHN: HST"
+     ],
+     [
+      "No. of speeds",
+      "F50CN: F12 x R12; F50CHN: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "F50CN: 26.8 km/h | 16.6 mph; F50CHN: 27.2 km/h | 16.9 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate | N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "43.2 L/min | 11.4 gpm"
+     ],
+     [
+      "Steering flow",
+      "19.4 L/min | 5.2 gpm"
+     ],
+     [
+      "Total flow",
+      "62.6 L/min | 16.5 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1500 kg | 3306 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "1673 lb / 757 kg | 1674 lb | 757 kg"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4/4"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "30 L | 7.9 gal"
+     ],
+     [
+      "Coolant",
+      "5.9 L | 1.5 qt"
+     ],
+     [
+      "Crankcase",
+      "4.8 L | 4.5 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "F50CN: 34 L | 9 gal; F50CHN: 37 L | 9.8 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L | 6.8 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3380 mm | 133.1 in."
+     ],
+     [
+      "Overall width",
+      "1477 mm | 58.15 in."
+     ],
+     [
+      "Wheelbase",
+      "1670 mm | 65.7 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2255 mm | 88.78 in."
+     ],
+     [
+      "Min. ground clearance",
+      "443.5 mm | 17.46 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2550 mm | 100.4 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2920 mm | 115 in."
+     ],
+     [
+      "Weight with cab",
+      "F50CN: 1711 kg | 3772.1 lb; F50CHN: 1702 kg | 3752.3 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "7-16, 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "11.2-24, 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "27x8.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "41x14.00-20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 215/70R16; 2: 240/70R16; 3: 200/70R16"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 11.2-24, 8PR; 2: 320/70R24; 3: 300/80R24"
+     ]
+    ]
+   }
+  ],
+  "slug": "t3048-f50c"
+ },
+ {
+  "name": "T4049 (T495)",
+  "intro": "The T4049 (T495) is a 45.3 hp Series 4 compact tractor with a 4-cylinder TYM T2300N3 diesel, available with a synchro-shuttle or HST transmission. Telescopic hitch linkages and stabilizers make rear implements quick to attach and swap, and it can be had with a foldable ROPS or a heated, air-conditioned cab.",
+  "features": [
+   "Telescopic linkages and stabilizers",
+   "4-cylinder TYM diesel engine with high output",
+   "Superior operator amenities",
+   "Durable power steering and axle configuration",
+   "3rd function hydraulic valve to enhance attachment capabilities",
+   "Easy maintenance and service",
+   "Cruise control switch (HST only)",
+   "Projection headlights",
+   "4-port rear hydraulic valve",
+   "3-range HST & 8F × 8R gear transmission",
+   "PTO switch",
+   "Digital instrument pane"
+  ],
+  "images": [
+   "/products/tractors/t4049-t495/0.webp",
+   "/products/tractors/t4049-t495/1.webp",
+   "/products/tractors/t4049-t495/2.webp",
+   "/products/tractors/t4049-t495/3.webp",
+   "/products/tractors/t4049-t495/4.webp",
+   "/products/tractors/t4049-t495/5.webp",
+   "/products/tractors/t4049-t495/6.webp",
+   "/products/tractors/t4049-t495/7.webp",
+   "/products/tractors/t4049-t495/8.webp",
+   "/products/tractors/t4049-t495/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300N3"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "45.3 hp / 34 kW"
+     ],
+     [
+      "PTO power",
+      "Mechanical: 36.3 hp / 27.2 kW ; HST: 33.5 hp / 25.1 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2286 cc"
+     ],
+     [
+      "Air cleaner",
+      "Single dry"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "IDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle / HST"
+     ],
+     [
+      "No. of speeds",
+      "SS: F8 x R8 ; HST: 3-range"
+     ],
+     [
+      "Max. traveling speed",
+      "Mechanical: 25.8 km/h / 16.0 mph ; HST: 24.3 km/h / 15.1mph"
+     ],
+     [
+      "Brakes",
+      "Wet disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic system",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "29 L/min"
+     ],
+     [
+      "Steering flow",
+      "17.8 L/min"
+     ],
+     [
+      "Total flow",
+      "46.8 L/min"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1733 kg"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "1384 kg"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "2"
+     ]
+    ]
+   },
+   {
+    "group": "Pto",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "60 L"
+     ],
+     [
+      "Coolant",
+      "6.5 L"
+     ],
+     [
+      "Crankcase",
+      "6.4 L"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "34.8 L / 9.2 gal"
+     ],
+     [
+      "Front axle",
+      "9.9 L"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3930 mm"
+     ],
+     [
+      "Overall width",
+      "1800 mm / 70.8 in."
+     ],
+     [
+      "Wheelbase",
+      "1935 mm"
+     ],
+     [
+      "Height to top of ROPS",
+      "2560 mm / 100.7 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2390 mm / 94.1 in."
+     ],
+     [
+      "Min. ground clearance",
+      "580 mm / 22.8 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "3080 mm"
+     ],
+     [
+      "Min. turn radius without brakes",
+      "3340 mm"
+     ],
+     [
+      "Weight with ROPS",
+      "1875 kg"
+     ],
+     [
+      "Weight with cab",
+      "1975 kg"
+     ]
+    ]
+   },
+   {
+    "group": "Standard tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "9.5-16 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "13.6-26 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "12-16.5 10PR"
+     ],
+     [
+      "R3 Turf - Rear",
+      "17.5L-24 8PR"
+     ],
+     [
+      "R4 Industrial - Front",
+      "305/70-16.5"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "17.5L-24 6PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t4049-t495"
+ },
+ {
+  "name": "T4048 (5025)",
+  "intro": "The T4048 (5025) is a 48 hp Series 4 compact tractor with a TYM T2300N2 diesel, offered as the 5025R (synchro-shuttle) or 5025H (HST). It pairs a heavy-duty 3-point hitch and stabilizers with a 2-speed independent PTO and is set up to work with a high-capacity front-end loader.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V engine",
+   "Tilt steering wheel",
+   "PTO on/off switch",
+   "Differential lock system and low turning angle",
+   "Water-separating fuel filter",
+   "Optional tires for various working conditions",
+   "Hood design",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Rear work light",
+   "High-capacity fuel tank",
+   "Joystick control for front-end loader"
+  ],
+  "images": [
+   "/products/tractors/t4048-5025/0.webp",
+   "/products/tractors/t4048-5025/1.webp",
+   "/products/tractors/t4048-5025/2.webp",
+   "/products/tractors/t4048-5025/3.webp",
+   "/products/tractors/t4048-5025/4.webp",
+   "/products/tractors/t4048-5025/5.webp",
+   "/products/tractors/t4048-5025/6.webp",
+   "/products/tractors/t4048-5025/7.webp",
+   "/products/tractors/t4048-5025/8.webp",
+   "/products/tractors/t4048-5025/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300N2"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "48 hp / 36 kW"
+     ],
+     [
+      "PTO power",
+      "41.3 hp / 31 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2287 cc"
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "5025R: Synchro-shuttle ; 5025H: HST"
+     ],
+     [
+      "No. of speeds",
+      "5025R: F12 x R12 ; 5025H: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "5025R: 28.8 km/h / 17.9 mph ; 5025H: 28.7 km/h / 17.8 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate / N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic system",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "43.2 L/min"
+     ],
+     [
+      "Steering flow",
+      "19.4 L/min"
+     ],
+     [
+      "Total flow",
+      "62.6 L/min"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1456 kg"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "937 kg"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4/4"
+     ]
+    ]
+   },
+   {
+    "group": "Pto",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "45 L"
+     ],
+     [
+      "Coolant",
+      "7.9 L"
+     ],
+     [
+      "Crankcase",
+      "4.5 L"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "5025R: 39 L / 10.3 gal ; 5025H: 42 L / 11.1 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3421 mm"
+     ],
+     [
+      "Overall width",
+      "1814 mm / 71.4 in."
+     ],
+     [
+      "Wheelbase",
+      "1806 mm"
+     ],
+     [
+      "Height to top of ROPS",
+      "5025R: 2500 mm / 98.4 in. ; 5025H: 2463 mm / 97.0 in."
+     ],
+     [
+      "Height to top of cabin",
+      "-"
+     ],
+     [
+      "Min. ground clearance",
+      "391 mm / 15.4 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2390 mm"
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2850 mm"
+     ],
+     [
+      "Weight with ROPS",
+      "5025R: 1795 kg / 3957.3 lb ; 5025H: 1802 kg / 3972.7 lb"
+     ],
+     [
+      "Weight with cab",
+      "-"
+     ]
+    ]
+   },
+   {
+    "group": "Standard tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 7-16 6PR ; 2: 8-16 4PR ; 3: 8-18 8PR ; 4: 9.5-16 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 12.4-24 6PR ; 2: 13.6-24 8PR ; 3: 13.6-24 8PR ; 4: 13.6-26 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "1: 27x8.5x15 ; 2: 29x12.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "1: 41x14x20 ; 2: 44x18x20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 305/70-16 ; 2: 265/70-16.5 ; 3: 200/70R16 ; 4: 200/70R16 ; 5: 200/70R16 ; 6: 240/70R16 ; 7: 240/70R16 ; 8: 240/70R16 ; 9: 240/70R16 ; 10: 260/70R16 ; 11: 260/70R16 ; 12: 260/70R16 ; 13: 260/70R16 ; 14: 280/70R16 ; 15: 280/70R18 ; 16: 280/70R18"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 17.5L24 6PR ; 2: 420/70R24 ; 3: 320/70R20 ; 4: 320/70R24 ; 5: 320/85R24 ; 6: 340/85R24 ; 7: 320/70R20 ; 8: 320/85R24 ; 9: 360/70R20 ; 10: 340/85R24 ; 11: 360/70R20 ; 12: 360/70R24 ; 13: 380/70R20 ; 14: 380/70R24 ; 15: 380/70R24 ; 16: 380/70R28"
+     ]
+    ]
+   }
+  ],
+  "slug": "t4048-5025"
+ },
+ {
+  "name": "T4048 (5025C)",
+  "intro": "The T4048 (5025C) is the cab version of the 48 hp Series 4 compact tractor, offered with a Hydro-Max HST or Synchro-Shuttle transmission. It adds a spacious, ergonomic cab with a deluxe adjustable seat and cruise control to the heavy-duty hitch and loader-ready setup.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V engine",
+   "Tilt steering wheel",
+   "PTO on/off switch",
+   "Differential lock system and low turning angle",
+   "Water-separating fuel filter",
+   "Optional tires for various working conditions",
+   "Hood design",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Highly responsive forward & reverse HST (T4048 (5025CH))",
+   "High-capacity fuel tank",
+   "Joystick control for front-end loader"
+  ],
+  "images": [
+   "/products/tractors/t4048-5025c/0.webp",
+   "/products/tractors/t4048-5025c/1.webp",
+   "/products/tractors/t4048-5025c/2.webp",
+   "/products/tractors/t4048-5025c/3.webp",
+   "/products/tractors/t4048-5025c/4.webp",
+   "/products/tractors/t4048-5025c/5.webp",
+   "/products/tractors/t4048-5025c/6.webp",
+   "/products/tractors/t4048-5025c/7.webp",
+   "/products/tractors/t4048-5025c/8.webp",
+   "/products/tractors/t4048-5025c/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300N2"
+     ],
+     [
+      "Type",
+      "Natural aspiration"
+     ],
+     [
+      "Engine power",
+      "48 hp / 36 kW"
+     ],
+     [
+      "PTO power",
+      "41.3 hp / 31 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2286 cc"
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle"
+     ],
+     [
+      "No. of speeds",
+      "5025C: F12 x R12 ; 5025CH: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "5025C: 28.8 km/h / 17.9 mph ; 5025CH: 28.7 km/h / 17.8 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate / N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic system",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "43.2 L/min"
+     ],
+     [
+      "Steering flow",
+      "19.4 L/min"
+     ],
+     [
+      "Total flow",
+      "62.6 L/min"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1456 kg"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "937 kg"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4/4"
+     ]
+    ]
+   },
+   {
+    "group": "Pto",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "45 L"
+     ],
+     [
+      "Coolant",
+      "7.9 L"
+     ],
+     [
+      "Crankcase",
+      "4.5 L"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "5025C: 39 L / 10.3 gal ; 5025CH: 42 L / 11.1 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3421 mm"
+     ],
+     [
+      "Overall width",
+      "1814 mm / 71.4 in."
+     ],
+     [
+      "Wheelbase",
+      "1806 mm"
+     ],
+     [
+      "Height to top of ROPS",
+      "-"
+     ],
+     [
+      "Height to top of cabin",
+      "5025C: 2500 mm / 98.4 in. ; 5025CH: 2463 mm / 97.0 in."
+     ],
+     [
+      "Min. ground clearance",
+      "391 mm / 15.4 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2390 mm"
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2850 mm"
+     ],
+     [
+      "Weight with cab",
+      "5025C: 2030 kg / 4475.4 lb ; 5025CH: 2026 kg / 4466.6 lb"
+     ],
+     [
+      "Weight with ROPS",
+      "-"
+     ]
+    ]
+   },
+   {
+    "group": "Standard tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 7-16 6PR ; 2: 8-16 4PR ; 3: 8-18 8PR ; 4: 9.5-16 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 12.4-24 6PR ; 2: 13.6-24 8PR ; 3: 13.6-24 8PR ; 4: 13.6-26 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "1: 27x8.5x15 ; 2: 29x12.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "1: 41x14x20 ; 2: 44x18x20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 305/70-16 ; 2: 265/70-16.5 ; 3: 200/70R16 ; 4: 200/70R16 ; 5: 200/70R16 ; 6: 240/70R16 ; 7: 240/70R16 ; 8: 240/70R16 ; 9: 240/70R16 ; 10: 260/70R16 ; 11: 260/70R16 ; 12: 260/70R16 ; 13: 260/70R16 ; 14: 280/70R16 ; 15: 280/70R18 ; 16: 280/70R18"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 17.5L24 6PR ; 2: 420/70R24 ; 3: 320/70R20 ; 4: 320/70R24 ; 5: 320/85R24 ; 6: 340/85R24 ; 7: 320/70R20 ; 8: 320/85R24 ; 9: 360/70R20 ; 10: 340/85R24 ; 11: 360/70R20 ; 12: 360/70R24 ; 13: 380/70R20 ; 14: 380/70R24 ; 15: 380/70R24 ; 16: 380/70R28"
+     ]
+    ]
+   }
+  ],
+  "slug": "t4048-5025c"
+ },
+ {
+  "name": "T4057 (T575)",
+  "intro": "The T4057 (T575) is a 55 hp Series 4 compact tractor with a 4-cylinder Stage V TYM diesel, with output comparable to a utility tractor in a sub-compact frame. Telescopic linkages, stabilizers and an external hitch lever make switching rear implements fast, and a 3rd function kit supports 4-in-1 bucket work.",
+  "features": [
+   "Telescopic linkages and stabilizers",
+   "4-cylinder TYM diesel engine with high output",
+   "Superior operator amenities",
+   "Durable power steering and axle configuration",
+   "3rd function hydraulic valve to enhance attachment capabilities",
+   "Easy maintenance and service",
+   "Cruise control switch (HST only)",
+   "Projection headlights",
+   "4-port rear hydraulic valve",
+   "3-range hydrostatic transmission",
+   "PTO switch",
+   "Digital instrument panel"
+  ],
+  "images": [
+   "/products/tractors/t4049-t495/0.webp",
+   "/products/tractors/t4049-t495/1.webp",
+   "/products/tractors/t4049-t495/2.webp",
+   "/products/tractors/t4049-t495/3.webp",
+   "/products/tractors/t4049-t495/4.webp",
+   "/products/tractors/t4049-t495/5.webp",
+   "/products/tractors/t4049-t495/6.webp",
+   "/products/tractors/t4049-t495/7.webp",
+   "/products/tractors/t4049-t495/8.webp",
+   "/products/tractors/t4049-t495/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300T3"
+     ],
+     [
+      "Type",
+      "Turbo"
+     ],
+     [
+      "Engine power",
+      "55 hp / 41 kW"
+     ],
+     [
+      "PTO power",
+      "Mechanical: 45.6 hp / 34.2 kW ; HST: 42.4 hp / 31.8 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2286 cc"
+     ],
+     [
+      "Air cleaner",
+      "Dual dry"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "IDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle / HST"
+     ],
+     [
+      "No. of speeds",
+      "SS: F8 x R8 ; HST: 3-range"
+     ],
+     [
+      "Max. traveling speed",
+      "Mechanical: 25.8 km/h / 16.0 mph ; HST: 24.3 km/h / 15.1 mph"
+     ],
+     [
+      "Brakes",
+      "Wet disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic system",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "29 L/min"
+     ],
+     [
+      "Steering flow",
+      "17.8 L/min"
+     ],
+     [
+      "Total flow",
+      "46.8 L/min"
+     ],
+     [
+      "Category, 3-point hitch",
+      "I"
+     ],
+     [
+      "Hitch lift capacity",
+      "1733 kg"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "1384 kg"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "2"
+     ]
+    ]
+   },
+   {
+    "group": "Pto",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "60 L"
+     ],
+     [
+      "Coolant",
+      "6.5 L"
+     ],
+     [
+      "Crankcase",
+      "6.4 L"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "34.8 L / 9.2 gal"
+     ],
+     [
+      "Front axle",
+      "9.9 L"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3930 mm"
+     ],
+     [
+      "Overall width",
+      "1800 mm / 70.8 in."
+     ],
+     [
+      "Wheelbase",
+      "1935 mm"
+     ],
+     [
+      "Height to top of ROPS",
+      "2560 mm / 100.7 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2390 mm / 94.1 in."
+     ],
+     [
+      "Min. ground clearance",
+      "580 mm / 22.8 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "3080 mm"
+     ],
+     [
+      "Min. turn radius without brakes",
+      "3340 mm"
+     ],
+     [
+      "Weight with ROPS",
+      "1875 kg"
+     ],
+     [
+      "Weight with cab",
+      "1975 kg"
+     ]
+    ]
+   },
+   {
+    "group": "Standard tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "9.5-16 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "13.6-26 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "12-16.5 10PR"
+     ],
+     [
+      "R3 Turf - Rear",
+      "17.5L-24 8PR"
+     ],
+     [
+      "R4 Industrial - Front",
+      "305/70-16.5"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "17.5L-24 6PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t4057-t575"
+ },
+ {
+  "name": "T4058 (6225)",
+  "intro": "The T4058 (6225) is a 57.3 hp Series 4 compact tractor with a turbocharged diesel and a choice of 4-range Hydro-Max HST or Synchro-Shuttle transmission. It combines a heavy-duty 3-point hitch and stabilizers with a 2-speed independent PTO and a loader-ready design for light- to medium-duty work.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V engine",
+   "Tilt steering wheel",
+   "PTO on/off switch",
+   "Differential lock system and low turning angle",
+   "Water-separating fuel filter",
+   "Optional tires for various working conditions",
+   "Hood design",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Rear work light",
+   "High-capacity fuel tank",
+   "Joystick control for front-end loader"
+  ],
+  "images": [
+   "/products/tractors/t4048-5025/0.webp",
+   "/products/tractors/t4048-5025/1.webp",
+   "/products/tractors/t4048-5025/2.webp",
+   "/products/tractors/t4048-5025/3.webp",
+   "/products/tractors/t4048-5025/4.webp",
+   "/products/tractors/t4048-5025/5.webp",
+   "/products/tractors/t4048-5025/6.webp",
+   "/products/tractors/t4048-5025/7.webp",
+   "/products/tractors/t4048-5025/8.webp",
+   "/products/tractors/t4048-5025/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300T3"
+     ],
+     [
+      "Type",
+      "Turbo"
+     ],
+     [
+      "Engine power",
+      "57.3 hp / 43 kW"
+     ],
+     [
+      "PTO power",
+      "52.9 hp / 39.7 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2287 cc"
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "6225R: Synchro-shuttle ; 6225H: HST"
+     ],
+     [
+      "No. of speeds",
+      "6225R: F12 x R12 ; 6225H: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "6225R: 28.8 km/h / 17.9 mph ; 6225H: 28.7 km/h / 17.8 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate / N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic system",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "43.2 L/min"
+     ],
+     [
+      "Steering flow",
+      "19.4 L/min"
+     ],
+     [
+      "Total flow",
+      "62.6 L/min"
+     ],
+     [
+      "Category, 3-point hitch",
+      "II"
+     ],
+     [
+      "Hitch lift capacity",
+      "1456 kg"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "937 kg"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4/4"
+     ]
+    ]
+   },
+   {
+    "group": "Pto",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "45 L"
+     ],
+     [
+      "Coolant",
+      "7.9 L"
+     ],
+     [
+      "Crankcase",
+      "4.5 L"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "6225R: 39 L / 10.3 gal ; 6225H: 42 L / 11.1 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3421 mm"
+     ],
+     [
+      "Overall width",
+      "1814 mm / 71.4 in."
+     ],
+     [
+      "Wheelbase",
+      "1806 mm"
+     ],
+     [
+      "Height to top of ROPS",
+      "6225R: 2500 mm / 98.4 in. ; 6225H: 2463 mm / 97.0 in."
+     ],
+     [
+      "Height to top of cabin",
+      "-"
+     ],
+     [
+      "Min. ground clearance",
+      "391 mm / 15.4 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2390 mm"
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2850 mm"
+     ],
+     [
+      "Weight with ROPS",
+      "6225R: 1795 kg / 3957.3 lb ; 6225H: 1802 kg / 3972.7 lb"
+     ],
+     [
+      "Weight with cab",
+      "-"
+     ]
+    ]
+   },
+   {
+    "group": "Standard tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 7-16 6PR ; 2: 8-16 4PR ; 3: 8-18 8PR ; 4: 9.5-16 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 12.4-24 6PR ; 2: 13.6-24 8PR ; 3: 13.6-24 8PR ; 4: 13.6-26 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "1: 27x8.5x15 ; 2: 29x12.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "1: 41x14x20 ; 2: 44x18x20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 305/70-16 ; 2: 265/70-16.5 ; 3: 200/70R16 ; 4: 200/70R16 ; 5: 200/70R16 ; 6: 240/70R16 ; 7: 240/70R16 ; 8: 240/70R16 ; 9: 240/70R16 ; 10: 260/70R16 ; 11: 260/70R16 ; 12: 260/70R16 ; 13: 260/70R16 ; 14: 280/70R16 ; 15: 280/70R18 ; 16: 280/70R18"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 17.5L24 6PR ; 2: 420/70R24 ; 3: 320/70R20 ; 4: 320/70R24 ; 5: 320/85R24 ; 6: 340/85R24 ; 7: 320/70R20 ; 8: 320/85R24 ; 9: 360/70R20 ; 10: 340/85R24 ; 11: 360/70R20 ; 12: 360/70R24 ; 13: 380/70R20 ; 14: 380/70R24 ; 15: 380/70R24 ; 16: 380/70R28"
+     ]
+    ]
+   }
+  ],
+  "slug": "t4058-6225"
+ },
+ {
+  "name": "T4058 (6225C)",
+  "intro": "The T4058 (6225C) is the cab version of the 57.3 hp Series 4 compact tractor, with a turbocharged diesel and a Hydro-Max HST or Synchro-Shuttle transmission. A spacious ergonomic cab with a deluxe adjustable seat and cruise control are added to the heavy-duty hitch and loader-ready setup.",
+  "features": [
+   "Eco-friendly TYM 4-cylinder Stage V engine",
+   "Tilt steering wheel",
+   "PTO on/off switch",
+   "Differential lock system and low turning angle",
+   "Water-separating fuel filter",
+   "Optional tires for various working conditions",
+   "Hood design",
+   "Comfortable suspension seat",
+   "Ergonomic lever",
+   "Highly responsive forward & reverse HST (T4058 (6225CH))",
+   "High-capacity fuel tank",
+   "Joystick control for front-end loader"
+  ],
+  "images": [
+   "/products/tractors/t4048-5025c/0.webp",
+   "/products/tractors/t4048-5025c/1.webp",
+   "/products/tractors/t4048-5025c/2.webp",
+   "/products/tractors/t4048-5025c/3.webp",
+   "/products/tractors/t4048-5025c/4.webp",
+   "/products/tractors/t4048-5025c/5.webp",
+   "/products/tractors/t4048-5025c/6.webp",
+   "/products/tractors/t4048-5025c/7.webp",
+   "/products/tractors/t4048-5025c/8.webp",
+   "/products/tractors/t4048-5025c/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "TYM T2300T3"
+     ],
+     [
+      "Type",
+      "Turbo"
+     ],
+     [
+      "Engine power",
+      "57.3 hp / 43 kW"
+     ],
+     [
+      "PTO power",
+      "52.9 hp / 39.7 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2600 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2287 cc"
+     ],
+     [
+      "Air cleaner",
+      "Dry element"
+     ],
+     [
+      "Alternator",
+      "12V, 50A"
+     ],
+     [
+      "Fuel system",
+      "Water-cooled diesel"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "6225C: Synchro-shuttle ; 6225CH: HST"
+     ],
+     [
+      "No. of speeds",
+      "6225C: F12 x R12 ; 6225CH: 3-Range"
+     ],
+     [
+      "Max. traveling speed",
+      "6225C: 28.8 km/h / 17.9 mph ; 6225CH: 28.7 km/h / 17.8 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate / N/A"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic system",
+    "rows": [
+     [
+      "Pump type",
+      "Gear pump"
+     ],
+     [
+      "Implement flow",
+      "43.2 L/min"
+     ],
+     [
+      "Steering flow",
+      "19.4 L/min"
+     ],
+     [
+      "Total flow",
+      "62.6 L/min"
+     ],
+     [
+      "Category, 3-point hitch",
+      "II"
+     ],
+     [
+      "Hitch lift capacity",
+      "1456 kg"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "937 kg"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4/4"
+     ]
+    ]
+   },
+   {
+    "group": "Pto",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "45 L"
+     ],
+     [
+      "Coolant",
+      "7.9 L"
+     ],
+     [
+      "Crankcase",
+      "4.5 L"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "6225C: 39 L / 10.3 gal ; 6225CH: 42 L / 11.1 gal"
+     ],
+     [
+      "Front axle",
+      "6.4 L"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3421 mm"
+     ],
+     [
+      "Overall width",
+      "1814 mm / 71.4 in."
+     ],
+     [
+      "Wheelbase",
+      "1806 mm"
+     ],
+     [
+      "Height to top of ROPS",
+      "-"
+     ],
+     [
+      "Height to top of cabin",
+      "6225C: 2500 mm / 98.4 in. ; 6225CH: 2463 mm / 97.0 in."
+     ],
+     [
+      "Min. ground clearance",
+      "391 mm / 15.4 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "2390 mm"
+     ],
+     [
+      "Min. turn radius without brakes",
+      "2850 mm"
+     ],
+     [
+      "Weight with cab",
+      "2030 kg"
+     ],
+     [
+      "Weight with ROPS",
+      "-"
+     ]
+    ]
+   },
+   {
+    "group": "Standard tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "1: 7-16 6PR ; 2: 8-16 4PR ; 3: 8-18 8PR ; 4: 9.5-16 6PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "1: 12.4-24 6PR ; 2: 13.6-24 8PR ; 3: 13.6-24 8PR ; 4: 13.6-26 8PR"
+     ],
+     [
+      "R3 Turf - Front",
+      "1: 27x8.5x15 ; 2: 29x12.5-15"
+     ],
+     [
+      "R3 Turf - Rear",
+      "1: 41x14x20 ; 2: 44x18x20"
+     ],
+     [
+      "R4 Industrial - Front",
+      "1: 305/70-16 ; 2: 265/70-16.5 ; 3: 200/70R16 ; 4: 200/70R16 ; 5: 200/70R16 ; 6: 240/70R16 ; 7: 240/70R16 ; 8: 240/70R16 ; 9: 240/70R16 ; 10: 260/70R16 ; 11: 260/70R16 ; 12: 260/70R16 ; 13: 260/70R16 ; 14: 280/70R16 ; 15: 280/70R18 ; 16: 280/70R18"
+     ],
+     [
+      "R4 Industrial - Rear",
+      "1: 17.5L24 6PR ; 2: 420/70R24 ; 3: 320/70R20 ; 4: 320/70R24 ; 5: 320/85R24 ; 6: 340/85R24 ; 7: 320/70R20 ; 8: 320/85R24 ; 9: 360/70R20 ; 10: 340/85R24 ; 11: 360/70R20 ; 12: 360/70R24 ; 13: 380/70R20 ; 14: 380/70R24 ; 15: 380/70R24 ; 16: 380/70R28"
+     ]
+    ]
+   }
+  ],
+  "slug": "t4058-6225c"
+ },
+ {
+  "name": "T5068 (T68)",
+  "intro": "The T5068 (T68) is a Series 5 compact utility tractor with a 67 hp Deutz engine and a 1964 kg hitch lift capacity. It pairs strong performance with convenience features in a refined design, for livestock, land clearing, material handling and landscaping work.",
+  "features": [
+   "EU Stage V certified Deutz engine with high power and torque at low RPMs",
+   "Wireless smartphone charger and cup warmer/cooler (select models only)",
+   "4-port rear hydraulic valves for implements with different functions",
+   "BOSCH electronic hydraulic control: quick turns, horizontal auto-level, sensitivity controls (select models only)",
+   "Comfortable suspension seat that reduces fatigue",
+   "Sun visor to cut glare (select models only)",
+   "Tiger face front fascia",
+   "Battery shut-off switch",
+   "Electronic organ-type pedal",
+   "LED interior lighting",
+   "Differential lock system",
+   "External hitch control buttons",
+   "Optional front-end loader with joystick controls and rear remote valves"
+  ],
+  "images": [
+   "/products/tractors/t5068-t68/0.webp",
+   "/products/tractors/t5068-t68/1.webp",
+   "/products/tractors/t5068-t68/2.webp",
+   "/products/tractors/t5068-t68/3.webp",
+   "/products/tractors/t5068-t68/4.webp",
+   "/products/tractors/t5068-t68/5.webp",
+   "/products/tractors/t5068-t68/6.webp",
+   "/products/tractors/t5068-t68/7.webp",
+   "/products/tractors/t5068-t68/8.webp",
+   "/products/tractors/t5068-t68/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Deutz TCD2.9L4"
+     ],
+     [
+      "Type",
+      "Turbo Charger"
+     ],
+     [
+      "Engine power",
+      "67 hp | 50 kW"
+     ],
+     [
+      "PTO power",
+      "61.3 hp | 46 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2200 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2925 cc | 178.5 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dual dry"
+     ],
+     [
+      "Alternator",
+      "12V, 95A"
+     ],
+     [
+      "Fuel system",
+      "CRDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle | Power shuttle"
+     ],
+     [
+      "No. of speeds",
+      "F24 × R24"
+     ],
+     [
+      "Max. traveling speed",
+      "36.9 km/h | 22.9 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "39.1 L/min | 10.3 gpm"
+     ],
+     [
+      "Steering flow",
+      "22 L/min | 5.8 gpm"
+     ],
+     [
+      "Total flow",
+      "61.1 L/min | 16.1 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "II"
+     ],
+     [
+      "Hitch lift capacity",
+      "1964 kg | 4330 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "1433 kg | 3159 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4-4"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E/1000 rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "70 L | 18.5 gal"
+     ],
+     [
+      "Coolant",
+      "10.6 L | 11.2 qt"
+     ],
+     [
+      "Crankcase",
+      "8.5 L | 8.9 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "42 L | 11 gal"
+     ],
+     [
+      "Front axle",
+      "16.3 L | 17.2 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "3982 mm | 156.8 in."
+     ],
+     [
+      "Overall width",
+      "1952 mm | 76.9 in."
+     ],
+     [
+      "Wheelbase",
+      "2155 mm | 84.8 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2615 mm | 103 in."
+     ],
+     [
+      "Min. ground clearance",
+      "440 mm | 17.3 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "3590 mm | 141.3 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "4120 mm | 162.2 in."
+     ],
+     [
+      "Weight with cab",
+      "2851 kg | 6285.4 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "11.2-20 8PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "11.2-20 8PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t5068-t68"
+ },
+ {
+  "name": "T5075 (T78)",
+  "intro": "The T5075 (T78) is a Series 5 compact utility tractor with a 74 hp Deutz engine and a 2338 kg hitch lift capacity. It offers the same convenience features as the T5068 with more power, a larger fuel tank and a higher lift capacity for medium- to heavy-duty jobs.",
+  "features": [
+   "EU Stage V certified Deutz engine with high power and torque at low RPMs",
+   "Wireless smartphone charger and cup warmer/cooler (select models only)",
+   "4-port rear hydraulic valves for implements with different functions",
+   "BOSCH electronic hydraulic control: quick turns, horizontal auto-level, sensitivity controls (select models only)",
+   "Comfortable suspension seat that reduces fatigue",
+   "Sun visor to cut glare (select models only)",
+   "Tiger face front fascia",
+   "Battery shut-off switch",
+   "Electronic organ-type pedal",
+   "LED interior lighting",
+   "Differential lock system",
+   "External hitch control buttons",
+   "Optional front-end loader with joystick controls and rear remote valves"
+  ],
+  "images": [
+   "/products/tractors/t5068-t68/0.webp",
+   "/products/tractors/t5068-t68/1.webp",
+   "/products/tractors/t5068-t68/2.webp",
+   "/products/tractors/t5068-t68/3.webp",
+   "/products/tractors/t5068-t68/4.webp",
+   "/products/tractors/t5068-t68/5.webp",
+   "/products/tractors/t5068-t68/6.webp",
+   "/products/tractors/t5068-t68/7.webp",
+   "/products/tractors/t5075-t78/8.webp",
+   "/products/tractors/t5075-t78/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Deutz TCD2.9L4"
+     ],
+     [
+      "Type",
+      "Turbo Charger"
+     ],
+     [
+      "Engine power",
+      "74 hp | 55.4 kW"
+     ],
+     [
+      "PTO power",
+      "64.8 hp | 48.6 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2200 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "2925 cc | 178.5 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dual dry"
+     ],
+     [
+      "Alternator",
+      "12V, 95A"
+     ],
+     [
+      "Fuel system",
+      "CRDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Synchro-shuttle | Power shuttle"
+     ],
+     [
+      "No. of speeds",
+      "F16 × R16 (Creep interlock)"
+     ],
+     [
+      "Max. traveling speed",
+      "36.6 km/h | 22.7 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Dry single plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "39.1 L/min | 10.3 gpm"
+     ],
+     [
+      "Steering flow",
+      "22 L/min | 5.8 gpm"
+     ],
+     [
+      "Total flow",
+      "61.1 L/min | 16.1 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "II"
+     ],
+     [
+      "Hitch lift capacity",
+      "2338 kg | 5154.4 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "1579 kg | 3481.1 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "4-4"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E rpm"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "90 L | 23.8 gal"
+     ],
+     [
+      "Coolant",
+      "10.6 L | 11.2 qt"
+     ],
+     [
+      "Crankcase",
+      "8 L | 8.5 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "68 L | 18 gal"
+     ],
+     [
+      "Front axle",
+      "16.4 L | 17.3 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "4269 mm | 168.0 in."
+     ],
+     [
+      "Overall width",
+      "2345 mm | 92.3 in."
+     ],
+     [
+      "Wheelbase",
+      "2188 mm | 86.1 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2664 mm | 104.9 in."
+     ],
+     [
+      "Min. ground clearance",
+      "467 mm | 18.4 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "3700 mm | 145.7 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "4135 mm | 162.8 in."
+     ],
+     [
+      "Weight with cab",
+      "3091kg | 6814.5 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "11.2-24 8PR"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "16.9-30 8PR"
+     ]
+    ]
+   }
+  ],
+  "slug": "t5075-t78"
+ },
+ {
+  "name": "T6115 (T115)",
+  "intro": "The T6115 (T115) is a Series 6 utility tractor with a 111 hp Deutz TCD 3.6 L4 common rail engine and a 3309 kg hitch lift capacity (optional 3900 kg). It combines an enhanced hitch, hydraulic top link and telematics for heavy-duty farm, construction and material handling work.",
+  "features": [
+   "Deutz TCD 3.6 L4 common rail engine with Bosch electronic hydraulic control; strong power and torque at lower rpm",
+   "Premium cabin with panoramic views and entry through both side doors",
+   "Rugged, shock-absorbing front axle with inboard planetary gears and 50-degree steering angle",
+   "High-capacity 3-point hitch with optional 3900 kg lift capacity",
+   "Full LED turn signals and work lamps",
+   "TFT LCD rear monitor system with rear view camera",
+   "Smart key with remote engine start, hitch control and push-button start/stop",
+   "Air-ride full suspension seat",
+   "Side view mirrors",
+   "Ergonomic operational control center",
+   "Organ type pedal",
+   "Hydraulic top link",
+   "Automatic PTO with lift and lower functions"
+  ],
+  "images": [
+   "/products/tractors/t6115-t115/0.webp",
+   "/products/tractors/t6115-t115/1.webp",
+   "/products/tractors/t6115-t115/2.webp",
+   "/products/tractors/t6115-t115/3.webp",
+   "/products/tractors/t6115-t115/4.webp",
+   "/products/tractors/t6115-t115/5.webp",
+   "/products/tractors/t6115-t115/6.webp",
+   "/products/tractors/t6115-t115/7.webp",
+   "/products/tractors/t6115-t115/8.webp",
+   "/products/tractors/t6115-t115/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Deutz TCD 3.6L4"
+     ],
+     [
+      "Type",
+      "Turbo charger"
+     ],
+     [
+      "Engine power",
+      "111 hp | 83 kW"
+     ],
+     [
+      "PTO power",
+      "109 hp | 80 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2200 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "3621 cc | 221 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dual dry"
+     ],
+     [
+      "Alternator",
+      "12V, 120A"
+     ],
+     [
+      "Fuel system",
+      "CRDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Power shuttle & Hi-Lo shift"
+     ],
+     [
+      "No. of speeds",
+      "F32 × R32 w/Creep"
+     ],
+     [
+      "Max. traveling speed",
+      "37.1 km/h | 23 mph"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Wet multi-plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "54.1 L/min | 14.3 gpm"
+     ],
+     [
+      "Steering flow",
+      "27.0 L/min | 7.1 gpm"
+     ],
+     [
+      "Total flow",
+      "81.1 L/min | 21.4 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "II"
+     ],
+     [
+      "Hitch lift capacity",
+      "3309 kg | 7295 lb (Optional: 3900 kg | 8598 lb)"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "2722 kg | 6008 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "6"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electric/Hydro"
+     ],
+     [
+      "PTO rear",
+      "540/540E/1000 rpm (Reversible shaft)"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "110 L | 29.1 gal"
+     ],
+     [
+      "Coolant",
+      "18.1 L | 19.1 qt"
+     ],
+     [
+      "Crankcase",
+      "8 L | 8.5 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "90.1 L | 23.8 gal"
+     ],
+     [
+      "Front axle",
+      "17.4 L | 18.4 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "4470 mm | 176 in."
+     ],
+     [
+      "Overall width",
+      "2270 mm | 89.4 in."
+     ],
+     [
+      "Wheelbase",
+      "2360 mm | 92.9 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2740 mm | 107.9 in."
+     ],
+     [
+      "Min. ground clearance",
+      "460 mm | 18.1 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "(L) 3660 mm | 144.1 in. / (R) 3670 mm | 144.5 in."
+     ],
+     [
+      "Min. turn radius without brakes",
+      "(L) 4310 mm | 169.7 in. / (R) 4350 mm | 171.3 in."
+     ],
+     [
+      "Weight with cab",
+      "4130 kg | 9105.1 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "13.6-24"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "18.4-34"
+     ]
+    ]
+   }
+  ],
+  "slug": "t6115-t115"
+ },
+ {
+  "name": "T6130",
+  "intro": "The T6130 is TYM's flagship Series 6 utility tractor, with a 127 hp Deutz TCD 3.6 L4 common rail engine and a 3747 kg hitch lift capacity. It combines smart technology, a premium cabin and powerful performance for farming, land clearing, construction and material handling.",
+  "features": [
+   "Deutz TCD 3.6 L4 common rail engine with Bosch electronic hydraulic control; strong power and torque at lower rpm",
+   "Premium cabin with panoramic views and entry through both side doors",
+   "Durable front axle with outboard planetary gears, limited-slip differential, 4 Wheel Auto mode and 47-degree steering angle",
+   "High-capacity category 2 3-point hitch for loads up to 8,262 lb.",
+   "Operational levers and controls that simplify gear shifting and implement control",
+   "10.1-inch Bluetooth-enabled touchscreen monitor with engine, transmission and 3-point hitch pages, diagnostics alerts, and front and rear camera views (rear standard)",
+   "Smart key with remote engine start, hitch control and push-button start/stop",
+   "Air-ride full suspension seat",
+   "Instructor's seat",
+   "Wireless charger and cup warmer/cooler",
+   "Heated rear window",
+   "Shift controller, APS and drive mode dial",
+   "Hydraulic top link",
+   "Automatic PTO with lift and lower functions"
+  ],
+  "images": [
+   "/products/tractors/t6130/0.webp",
+   "/products/tractors/t6130/1.webp",
+   "/products/tractors/t6130/2.webp",
+   "/products/tractors/t6115-t115/3.webp",
+   "/products/tractors/t6130/4.webp",
+   "/products/tractors/t6130/5.webp",
+   "/products/tractors/t6130/6.webp",
+   "/products/tractors/t6130/7.webp",
+   "/products/tractors/t6130/8.webp",
+   "/products/tractors/t6130/9.webp"
+  ],
+  "specs": [
+   {
+    "group": "Engine",
+    "rows": [
+     [
+      "Engine manufacturer",
+      "Deutz TCD3.6L4"
+     ],
+     [
+      "Type",
+      "Water-cooled, 4-cylinder diesel engine"
+     ],
+     [
+      "Engine power",
+      "127 hp | 95 kW"
+     ],
+     [
+      "PTO power",
+      "118 hp | 87 kW"
+     ],
+     [
+      "Rated engine speed",
+      "2200 rpm"
+     ],
+     [
+      "No. of cylinders",
+      "4"
+     ],
+     [
+      "Displacement",
+      "3621 cc | 221 cu. in."
+     ],
+     [
+      "Air cleaner",
+      "Dual dry"
+     ],
+     [
+      "Alternator",
+      "12V, 120A"
+     ],
+     [
+      "Fuel system",
+      "CRDI"
+     ]
+    ]
+   },
+   {
+    "group": "Powertrain",
+    "rows": [
+     [
+      "Transmission type",
+      "Power shuttle / 6-speed shift"
+     ],
+     [
+      "No. of speeds",
+      "F36 × R36"
+     ],
+     [
+      "Max. traveling speed",
+      "23 mph | 37 km/h"
+     ],
+     [
+      "Brakes",
+      "Wet, Multi disc"
+     ],
+     [
+      "Steering",
+      "Hydrostatic"
+     ],
+     [
+      "Clutch",
+      "Wet Multi Plate"
+     ]
+    ]
+   },
+   {
+    "group": "Hydraulic System",
+    "rows": [
+     [
+      "Pump type",
+      "Dual gear pump"
+     ],
+     [
+      "Implement flow",
+      "76.2 L/min | 20.1 gpm"
+     ],
+     [
+      "Steering flow",
+      "34.4 L/min | 9.1 gpm"
+     ],
+     [
+      "Total flow",
+      "110.6 L/min | 29.2 gpm"
+     ],
+     [
+      "Category, 3-point hitch",
+      "II"
+     ],
+     [
+      "Hitch lift capacity",
+      "3747 kg | 8260.7 lb"
+     ],
+     [
+      "Hitch lift capacity at 24 inches behind link ends",
+      "3635 kg | 8013.8 lb"
+     ],
+     [
+      "Lift control type",
+      "Position/Draft"
+     ],
+     [
+      "No. of standard remote valves",
+      "6"
+     ]
+    ]
+   },
+   {
+    "group": "PTO",
+    "rows": [
+     [
+      "PTO type",
+      "Independent"
+     ],
+     [
+      "PTO control",
+      "Electro-hydraulic"
+     ],
+     [
+      "PTO rear",
+      "540/540E/1000 rpm (Reversible shaft)"
+     ]
+    ]
+   },
+   {
+    "group": "Capacities",
+    "rows": [
+     [
+      "Fuel tank",
+      "190 L | 50.2 gal"
+     ],
+     [
+      "Coolant",
+      "18.1 L | 19.1 qt"
+     ],
+     [
+      "Crankcase",
+      "8 L | 8.5 qt"
+     ],
+     [
+      "Transmission/Hydraulics system",
+      "26.9 gal | 101.8 L"
+     ],
+     [
+      "Front axle",
+      "6 L | 6.3 qt"
+     ]
+    ]
+   },
+   {
+    "group": "Dimensions & Weights",
+    "rows": [
+     [
+      "Overall length with 3-point hitch",
+      "4490 mm | 176.8 in."
+     ],
+     [
+      "Overall width",
+      "2270 mm | 88.4 in."
+     ],
+     [
+      "Wheelbase",
+      "2590 mm | 102 in."
+     ],
+     [
+      "Height to top of cabin",
+      "2940 mm | 115.7 in."
+     ],
+     [
+      "Min. ground clearance",
+      "410 mm | 16.1 in."
+     ],
+     [
+      "Min. turn radius with brakes",
+      "(L) 165.7 in. | 4210 mm / (R) 165.5 in. | 4230 mm"
+     ],
+     [
+      "Min. turn radius without brakes",
+      "(L) 186.6 in. | 4740 mm / (R) 189 in. | 4800 mm"
+     ],
+     [
+      "Weight with cab",
+      "4545 kg | 10020 lb"
+     ]
+    ]
+   },
+   {
+    "group": "Standard Tires",
+    "rows": [
+     [
+      "R1 Agricultural - Front",
+      "380/85 R28"
+     ],
+     [
+      "R1 Agricultural - Rear",
+      "460/85 R38"
+     ]
+    ]
+   }
+  ],
+  "slug": "t6130"
+ }
+]
