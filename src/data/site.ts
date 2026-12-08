@@ -261,3 +261,15 @@ export const resources = [
 export const oshaChecklist = "https://www.osha.gov/training/library/powered-industrial-trucks/checklist-0";
 
 export const laServiceAreas = ["Long Beach, CA", "Santa Monica, CA", "Pasadena, CA", "Glendale, CA", "Torrance, CA"];
+
+// Promotional lines shown in the home page ticker and hero badge
+// (offers taken from beachcitylift.com: featured deals, promotions and the PM coupon).
+export const promoLines = [
+  { tag: "Lease Special", text: "Lease a Tailift ZFBT20-L electric forklift from $539/month", href: "/contact" },
+  { tag: "Trade-In Rebate", text: "Trade in your old forklift for a rebate on a new one (terms apply)", href: "/contact" },
+  { tag: "Save 10%", text: "10% off preventative maintenance with our PM coupon", href: "/service" },
+  { tag: "Refurbished", text: "Refurbished 3219 scissor lift — only $7,500", href: "/sales" },
+  { tag: "Special Offer", text: "JLG G5-18A telehandler — call for special pricing", href: "/sales/aerial-lift" },
+  { tag: "Same-Day", text: "OSHA forklift certification in about 2.5 hours — English & Spanish", href: "/service#osha" },
+  { tag: "Lease Offers", text: "Lease deals on ZFBT18-L, ZFB25C, PFG25, PFG25C & PFG36HD", href: "/sales" },
+];

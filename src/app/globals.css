@@ -123,6 +123,12 @@ h3,
   transform: scaleX(1);
 }
 
+.promo-border {
+  background: linear-gradient(90deg, #ef4130, var(--color-brand-light), #38bdf8, #ef4130);
+  background-size: 300% 100%;
+  animation: shimmer 4s linear infinite;
+}
+
 .animate-marquee {
   animation: marquee 35s linear infinite;
 }

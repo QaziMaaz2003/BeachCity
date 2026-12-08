@@ -3,11 +3,12 @@
 import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowRight, Play } from "lucide-react";
-import { company, photos, unsplash } from "@/data/site";
+import { photos, unsplash } from "@/data/site";
+import PromoRotator from "./PromoRotator";
 
 export default function HomeHero() {
   return (
-    <section className="relative isolate flex min-h-[calc(100svh-4.75rem)] items-center overflow-hidden bg-navy-900 text-white lg:min-h-[calc(100svh-6.75rem)]">
+    <section className="relative isolate flex min-h-[calc(100svh-7.5rem)] items-center overflow-hidden bg-navy-900 text-white lg:min-h-[calc(100svh-9.5rem)]">
       <motion.div
         className="absolute inset-0 -z-10 bg-cover bg-center opacity-40"
         style={{ backgroundImage: `url(${unsplash(photos.warehouse, 2000)})` }}
@@ -20,15 +21,7 @@ export default function HomeHero() {
 
       <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-5 py-8 lg:grid-cols-[1.15fr_1fr] lg:gap-12 lg:py-10">
         <div>
-          <motion.p
-            initial={{ opacity: 0, x: -40 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            className="mb-5 inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs sm:px-5 sm:text-sm font-semibold text-white/90"
-          >
-            <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-brand-light" />
-            Orange County&apos;s Trusted Forklift Source Since {company.since}
-          </motion.p>
+          <PromoRotator />
           <h1 className="text-[clamp(2.5rem,min(13vw,9svh),3.75rem)] font-extrabold leading-[0.95] sm:text-[clamp(3.5rem,min(10vw,11svh),6rem)] lg:text-[clamp(3.25rem,min(6.3vw,12svh),6rem)]">
             <motion.span className="block" initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.2 }}>
               Powering Your
@@ -58,7 +51,7 @@ export default function HomeHero() {
         >
           <div className="overflow-hidden rounded-3xl border-4 border-white/25 shadow-2xl shadow-black/40">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={unsplash(photos.worker, 900, 1000)} alt="Forklift operator wearing a hard hat" className="h-[min(36rem,calc(100svh-13rem))] min-h-72 w-full object-cover" />
+            <img src={unsplash(photos.worker, 900, 1000)} alt="Forklift operator wearing a hard hat" className="h-[min(36rem,calc(100svh-16rem))] min-h-72 w-full object-cover" />
           </div>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -67,7 +60,7 @@ export default function HomeHero() {
             className="animate-float absolute -bottom-6 -left-8 flex items-center gap-3 rounded-2xl border border-white/20 bg-navy-800/90 px-5 py-4 shadow-xl backdrop-blur"
           >
             <span className="grid h-12 w-12 place-items-center rounded-xl bg-emerald-900/70 font-display text-xl font-extrabold text-emerald-300">40+</span>
-            <span className="leading-tight"><strong className="block">Years of</strong><span className="text-sm text-brand-light">Excellence</span></span>
+            <span className="leading-tight"><strong className="block">Years of</strong><span className="text-sm text-brand-light">Excellence · Since 1981</span></span>
           </motion.div>
         </motion.div>
       </div>

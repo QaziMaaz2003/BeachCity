@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Check } from "lucide-react";
 import HomeHero from "@/components/HomeHero";
+import PromoTicker from "@/components/PromoTicker";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import CountUp from "@/components/CountUp";
@@ -11,6 +12,7 @@ import { brands, company, faqs, featuredDeals, photos, services, stats, unsplash
 export default function Home() {
   return (
     <>
+      <PromoTicker />
       <HomeHero />
 
       {/* Stats */}
