@@ -11,8 +11,8 @@ export default function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [dropdown, setDropdown] = useState(false);
-  const [mobileSales, setMobileSales] = useState(false);
+  const [dropdown, setDropdown] = useState<string | null>(null);
+  const [mobileSub, setMobileSub] = useState<string | null>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -25,16 +25,16 @@ export default function Navbar() {
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setMobileOpen(false);
-    setDropdown(false);
+    setDropdown(null);
   }, [pathname]);
 
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
-  const openDrop = () => {
+  const openDrop = (label: string) => {
     if (closeTimer.current) clearTimeout(closeTimer.current);
-    setDropdown(true);
+    setDropdown(label);
   };
   const closeDrop = () => {
-    closeTimer.current = setTimeout(() => setDropdown(false), 150);
+    closeTimer.current = setTimeout(() => setDropdown(null), 150);
   };
 
   const linkCls = (active: boolean) =>
@@ -73,13 +73,13 @@ export default function Navbar() {
           <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Main">
             {navItems.map((item) =>
               item.children ? (
-                <div key={item.label} className="relative" onMouseEnter={openDrop} onMouseLeave={closeDrop}>
-                  <Link href={item.href} aria-haspopup="menu" aria-expanded={dropdown} className={`${linkCls(isActive(item.href))} flex items-center gap-1`}>
+                <div key={item.label} className="relative" onMouseEnter={() => openDrop(item.label)} onMouseLeave={closeDrop}>
+                  <Link href={item.href} aria-haspopup="menu" aria-expanded={dropdown === item.label} className={`${linkCls(isActive(item.href))} flex items-center gap-1`}>
                     {item.label}
-                    <ChevronDown size={14} className={`transition-transform ${dropdown ? "rotate-180" : ""}`} />
+                    <ChevronDown size={14} className={`transition-transform ${dropdown === item.label ? "rotate-180" : ""}`} />
                   </Link>
                   <AnimatePresence>
-                    {dropdown && (
+                    {dropdown === item.label && (
                       <motion.div
                         initial={{ opacity: 0, y: 12, scale: 0.97 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -134,12 +134,12 @@ export default function Navbar() {
                   <div key={item.label}>
                     <div className="flex items-center justify-between border-b border-slate-200">
                       <Link href={item.href} className="flex-1 py-3 font-semibold text-navy-900">{item.label}</Link>
-                      <button onClick={() => setMobileSales((s) => !s)} aria-label="Toggle Sales submenu" className="p-3 text-brand-dark">
-                        <ChevronDown className={`transition-transform ${mobileSales ? "rotate-180" : ""}`} />
+                      <button onClick={() => setMobileSub((s) => (s === item.label ? null : item.label))} aria-label={`Toggle ${item.label} submenu`} aria-expanded={mobileSub === item.label} className="p-3 text-brand-dark">
+                        <ChevronDown className={`transition-transform ${mobileSub === item.label ? "rotate-180" : ""}`} />
                       </button>
                     </div>
                     <AnimatePresence>
-                      {mobileSales && (
+                      {mobileSub === item.label && (
                         <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} className="overflow-hidden pl-4">
                           {item.children.map((c) => (
                             <Link key={c.href} href={c.href} className="block border-b border-slate-100 py-3 text-sm font-medium text-slate-600">{c.label}</Link>

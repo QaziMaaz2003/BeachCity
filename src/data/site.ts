@@ -96,6 +96,14 @@ export const navItems = [
       { label: "Tractors", href: "/sales/tractors" },
     ],
   },
+  {
+    label: "Equipments",
+    href: "/equipments",
+    children: [
+      { label: "Used Equipment", href: "/equipments/used-equipment" },
+      { label: "Reconditioned", href: "/equipments/reconditioned" },
+    ],
+  },
   { label: "Service", href: "/service" },
   { label: "Rent", href: "/rent" },
   { label: "Location", href: "/locations" },
