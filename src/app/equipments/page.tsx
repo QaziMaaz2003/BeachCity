@@ -8,7 +8,7 @@ import CTABand from "@/components/CTABand";
 import { photos, unsplash } from "@/data/site";
 import { preOwned } from "@/data/preowned";
 
-export const metadata: Metadata = { title: "Equipments" };
+export const metadata: Metadata = { title: "Equipments", robots: { index: false, follow: false } }; // hidden for now
 
 const sections = [
   {

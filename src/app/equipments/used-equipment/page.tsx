@@ -5,7 +5,7 @@ import CTABand from "@/components/CTABand";
 import { photos } from "@/data/site";
 import { preOwned } from "@/data/preowned";
 
-export const metadata: Metadata = { title: "Used Equipment" };
+export const metadata: Metadata = { title: "Used Equipment", robots: { index: false, follow: false } }; // hidden for now
 
 export default function UsedEquipmentPage() {
   return (
