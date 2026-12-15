@@ -85,14 +85,14 @@ export const locations = [
   },
 ];
 
-// Navbar order: Forklift, Aerial Lift, Tractors (Sales sub-pages shown directly), Service, Rent, Location, Contact, Financial Documents.
+// Navbar order: Aerial Lift Sales, Forklift Sales, Tractor Sales (Sales sub-pages shown directly), Service, Rent, Location, Contact, Financial Documents.
 // The Equipments section (/equipments) is built but hidden from the navbar for now.
 export type NavItem = { label: string; href: string; children?: { label: string; href: string }[] };
 
 export const navItems: NavItem[] = [
-  { label: "Forklift", href: "/sales/forklift" },
-  { label: "Aerial Lift", href: "/sales/aerial-lift" },
-  { label: "Tractors", href: "/sales/tractors" },
+  { label: "Aerial Lift Sales", href: "/sales/aerial-lift" },
+  { label: "Forklift Sales", href: "/sales/forklift" },
+  { label: "Tractor Sales", href: "/sales/tractors" },
   { label: "Service", href: "/service" },
   { label: "Rent", href: "/rent" },
   { label: "Location", href: "/locations" },
