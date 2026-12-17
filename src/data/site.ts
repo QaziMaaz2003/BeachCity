@@ -93,6 +93,7 @@ export const navItems: NavItem[] = [
   { label: "Aerial Lift Sales", href: "/sales/aerial-lift" },
   { label: "Forklift Sales", href: "/sales/forklift" },
   { label: "Tractor Sales", href: "/sales/tractors" },
+  { label: "Certified Pre-Owned", href: "/certified-pre-owned" },
   { label: "Service", href: "/service" },
   { label: "Rent", href: "/rent" },
   { label: "Location", href: "/locations" },
@@ -167,29 +168,26 @@ export const serviceOfferings = [
   },
 ];
 
-export const rentalInventory = [
-  "Doc Stocker",
-  "3000 lbs Capacity Electric Forklift",
-  "5000 lbs Capacity Propane Forklift",
-  "Reach Truck",
-  "Scissor Lift - 22 ft Working Platform",
-  "Articulating Boom Lift",
-  "5000 lbs Capacity Electric Forklift",
-  "6000 lbs Capacity Propane Forklift",
-  "Single Reach Truck",
-  "Scissor Lift - 25 ft Working Platform",
-  "Telehandler",
-  "8000 lbs Capacity Electric Forklift",
-  "Order Picker",
-  "Double Reach Truck",
-  "Pallet Jack",
+// Rental fleet shown on /rent (names from beachcitylift.com/forklift-rentals; photos are our own local product images).
+const fk = (slug: string) => `/products/forklifts/${slug}/0.webp`;
+const ae = (id: number) => `/products/aerial/${id}.webp`;
+export const rentalItems = [
+  { name: "Doc Stocker", image: fk("t-ctd") },
+  { name: "3000 lbs Capacity Electric Forklift", image: fk("z-series-zfbt18-20") },
+  { name: "5000 lbs Capacity Propane Forklift", image: fk("z-series-pfg18-36") },
+  { name: "Reach Truck", image: fk("t-cpd") },
+  { name: "Scissor Lift - 22 ft Working Platform", image: ae(149766) },
+  { name: "Articulating Boom Lift", image: ae(142273) },
+  { name: "5000 lbs Capacity Electric Forklift", image: fk("z-series-zfb15-35") },
+  { name: "6000 lbs Capacity Propane Forklift", image: fk("z-series-pfg18c-30c") },
+  { name: "Single Reach Truck", image: fk("t-cqdh") },
+  { name: "Scissor Lift - 25 ft Working Platform", image: ae(149764) },
+  { name: "Telehandler", image: ae(146631) },
+  { name: "8000 lbs Capacity Electric Forklift", image: fk("new-energy-truck") },
+  { name: "Order Picker", image: fk("t-ops") },
+  { name: "Double Reach Truck", image: fk("vna-trucks") },
+  { name: "Pallet Jack", image: fk("cbd18kd") },
 ];
-
-export const rentalImages: Record<string, string> = {
-  "Doc Stocker": photos.boxes,
-  "Order Picker": photos.warehouse,
-  "Pallet Jack": photos.emptyWarehouse,
-};
 
 export const faqs = [
   { q: "Does Beach City Lift include services on rentals?", a: "Yes. BCL provides service support for all rental equipment for the duration of use." },

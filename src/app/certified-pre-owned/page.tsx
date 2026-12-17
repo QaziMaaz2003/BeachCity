@@ -5,17 +5,17 @@ import CTABand from "@/components/CTABand";
 import { photos } from "@/data/site";
 import { preOwned } from "@/data/preowned";
 
-export const metadata: Metadata = { title: "Used Equipment", robots: { index: false, follow: false } }; // hidden for now
+export const metadata: Metadata = { title: "Certified Pre-Owned Equipment" };
 
-export default function UsedEquipmentPage() {
+export default function CertifiedPreOwnedPage() {
   return (
     <>
       <PageHero
-        eyebrow="Equipments"
-        title="Used equipment"
-        text="Certified pre-owned forklifts with competitive pricing, fast delivery and easy financing."
+        eyebrow="Used equipment"
+        title="Certified Pre-Owned"
+        text="Certified pre-owned forklifts near Los Angeles & Orange County — competitive pricing, fast delivery and easy financing."
         image={photos.emptyWarehouse}
-        crumbs={[{ label: "Equipments", href: "/equipments" }, { label: "Used Equipment" }]}
+        crumbs={[{ label: "Certified Pre-Owned" }]}
       />
 
       {/* Certified pre-owned */}

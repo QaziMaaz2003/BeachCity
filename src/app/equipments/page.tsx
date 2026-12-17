@@ -12,8 +12,8 @@ export const metadata: Metadata = { title: "Equipments", robots: { index: false,
 
 const sections = [
   {
-    title: "Used Equipment",
-    href: "/equipments/used-equipment",
+    title: "Certified Pre-Owned",
+    href: "/certified-pre-owned",
     image: photos.emptyWarehouse,
     text: "Certified pre-owned forklifts near Los Angeles & Orange County, with delivery available.",
     count: `${preOwned.length} units`,

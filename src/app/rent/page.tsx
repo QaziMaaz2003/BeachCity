@@ -1,75 +1,98 @@
 import type { Metadata } from "next";
-import { ArrowUpRight, Check } from "lucide-react";
+import { ArrowUpRight, Clock, Mail, MapPin, Phone } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
-import CTABand from "@/components/CTABand";
-import { company, laServiceAreas, photos, rentalImages, rentalInventory, unsplash } from "@/data/site";
+import { company, locations, photos, rentalItems } from "@/data/site";
 
 export const metadata: Metadata = { title: "Forklift & Equipment Rentals" };
-
-const rotation = [photos.warehouse, photos.boxes, photos.emptyWarehouse, photos.construction, photos.logistics];
 
 export default function RentPage() {
   return (
     <>
       <PageHero
-        eyebrow="Rent"
-        title="Forklift & equipment rentals"
-        text="Why rent forklifts at Beach City Lift? Flexible terms, competitive pricing and fast delivery — with no long-term commitment."
+        eyebrow="Rentals"
+        title="Forklift & Equipment Rentals"
+        text="Flexible terms, competitive pricing and fast delivery — with no long-term commitment."
         image={photos.boxes}
-        crumbs={[{ label: "Rent" }]}
+        crumbs={[{ label: "Rentals" }]}
       >
         <a href={company.rentalSite} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-brand px-7 py-4 font-extrabold uppercase tracking-wider text-white hover:bg-brand-dark">Rent online <ArrowUpRight size={18} /></a>
       </PageHero>
 
-      <section className="py-24">
-        <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2">
-          <Reveal direction="right">
-            <SectionHeading eyebrow="Rentals" title="Rent smarter, not harder" />
-            <p className="-mt-6 text-lg text-slate-600">Renting suits short-term or project use, avoiding upfront, maintenance and storage costs. Choose daily, weekly or monthly rental terms — with reduced rates for long-term rentals.</p>
+      {/* Rental equipment grid */}
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto max-w-7xl px-5">
+          <SectionHeading eyebrow="Rental Equipment" title="Featured rental equipment" text="Select any item to continue to our rental site." center />
+          <ul className="grid grid-cols-2 gap-3 sm:gap-6 md:grid-cols-3 xl:grid-cols-5">
+            {rentalItems.map((item, i) => (
+              <li key={item.name} className="min-w-0">
+                <Reveal delay={(i % 5) * 0.08}>
+                  <a href={company.rentalSite} target="_blank" rel="noreferrer" className="group block h-full overflow-hidden rounded-2xl border border-navy-900/10 bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
+                    <div className="grid aspect-[4/5] place-items-center overflow-hidden bg-gradient-to-b from-sand to-white p-3 sm:p-5">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={item.image} alt={`${item.name} for rent at Beach City Lift`} loading="lazy" className="max-h-full max-w-full object-contain transition duration-500 group-hover:scale-110" />
+                    </div>
+                    <div className="flex items-start justify-between gap-2 border-t border-navy-900/10 p-3 sm:p-4">
+                      <h3 className="break-words text-sm font-extrabold sm:text-lg uppercase leading-tight text-navy-900">{item.name}</h3>
+                      <ArrowUpRight size={18} className="mt-0.5 shrink-0 text-brand-dark transition group-hover:-translate-y-1 group-hover:translate-x-1" />
+                    </div>
+                  </a>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Why rent */}
+      <section className="bg-navy-900 py-20 text-white sm:py-24">
+        <div className="mx-auto max-w-4xl px-5 text-center">
+          <Reveal>
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-brand-light">Rentals</p>
+            <h2 className="text-4xl font-extrabold uppercase sm:text-5xl">Why rent forklifts at Beach City Lift?</h2>
+            <p className="mt-6 text-lg leading-relaxed text-white/80">
+              Renting is the cost-effective choice when you need equipment for a specific project or short-term use. It avoids the upfront cost, maintenance and storage of ownership. Beach City Lift offers flexible rental terms, competitive pricing and fast delivery, so the right forklift is ready for you — without a long-term commitment.
+            </p>
           </Reveal>
+        </div>
+      </section>
+
+      {/* Business hours + locations */}
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
+          <Reveal direction="right">
+            <div className="h-full rounded-2xl bg-sand p-7">
+              <h2 className="text-3xl font-extrabold uppercase text-navy-900">Business Hours</h2>
+              <ul className="mt-5 space-y-3">
+                {company.hours.map((h) => (
+                  <li key={h.day} className="flex items-start gap-3 text-slate-700">
+                    <Clock size={18} className="mt-1 shrink-0 text-brand-dark" />
+                    <span><strong className="text-navy-900">{h.day}:</strong> {h.time}</span>
+                  </li>
+                ))}
+              </ul>
+              <a href={company.phoneHref} className="mt-7 inline-flex items-center gap-2 rounded-lg bg-brand px-6 py-3 font-extrabold uppercase tracking-wider text-white transition hover:bg-brand-dark">
+                <Phone size={18} /> Call Now
+              </a>
+            </div>
+          </Reveal>
+
           <Reveal direction="left">
-            <ul className="grid gap-3 sm:grid-cols-2">
-              {["Daily, weekly and monthly rates", "Reduced long-term rates", "Material handling accessories for rent", "Financing available", "Service support during every rental", "Fast local delivery"].map((t) => (
-                <li key={t} className="flex items-center gap-3 rounded-xl bg-sand p-4 font-semibold text-white"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand"><Check size={16} /></span>{t}</li>
+            <h2 className="text-3xl font-extrabold uppercase text-navy-900">Business Locations</h2>
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+              {locations.map((l) => (
+                <li key={l.name} className="min-w-0 rounded-2xl border border-navy-900/10 bg-white p-5 shadow-sm">
+                  <h3 className="text-xl font-extrabold uppercase text-navy-900">{l.name}</h3>
+                  <p className="mt-2 flex items-start gap-2 text-sm text-slate-600"><MapPin size={16} className="mt-0.5 shrink-0 text-brand-dark" />{l.address}</p>
+                  <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="mt-1.5 flex items-center gap-2 text-sm font-semibold text-navy-900 hover:text-brand-dark"><Phone size={16} className="shrink-0 text-brand-dark" />{l.phone}</a>
+                  <a href={`mailto:${l.email}`} className="mt-1.5 flex items-center gap-2 break-all text-sm text-slate-600 hover:text-brand-dark"><Mail size={16} className="shrink-0 text-brand-dark" />{l.email}</a>
+                </li>
               ))}
             </ul>
           </Reveal>
         </div>
       </section>
-
-      <section className="bg-sand py-24">
-        <div className="mx-auto max-w-7xl px-5">
-          <SectionHeading eyebrow="Rental Inventory" title="Equipment available to rent" text="Select any item to continue to our rental site." center />
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {rentalInventory.map((name, i) => (
-              <Reveal key={name} delay={(i % 3) * 0.1}>
-                <a href={company.rentalSite} target="_blank" rel="noreferrer" className="group block overflow-hidden rounded-2xl bg-white shadow-md transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
-                  <div className="h-44 overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={unsplash(rentalImages[name] ?? rotation[i % rotation.length], 700, 400)} alt={name} className="h-full w-full object-cover transition duration-700 group-hover:scale-110" />
-                  </div>
-                  <div className="flex items-center justify-between gap-3 p-5">
-                    <h3 className="text-2xl font-extrabold uppercase leading-tight text-navy-900">{name}</h3>
-                    <ArrowUpRight className="shrink-0 text-brand-dark transition group-hover:translate-x-1 group-hover:-translate-y-1" />
-                  </div>
-                </a>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-24">
-        <div className="mx-auto max-w-7xl px-5">
-          <SectionHeading eyebrow="Los Angeles" title="Forklift sales & rentals in Los Angeles" text="Full-service forklift solutions — new, used and heavy-duty equipment, reliable parts with fast pickup or shipping, and quick, dependable service. We will reach out to you within 1 business day." />
-          <div className="flex flex-wrap gap-3">
-            {laServiceAreas.map((a) => <span key={a} className="rounded-full bg-navy-900 px-5 py-2 text-sm font-bold text-brand-light">{a}</span>)}
-          </div>
-        </div>
-      </section>
-      <CTABand title="Ready to rent?" text="Call or request a quote for daily, weekly or monthly rates." />
     </>
   );
 }

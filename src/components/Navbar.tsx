@@ -57,15 +57,15 @@ export default function Navbar() {
       </div>
 
       <div className={`border-b-4 border-brand/90 bg-white transition-shadow duration-300 ${scrolled ? "shadow-xl" : "shadow-sm"}`}>
-        <div className={`mx-auto flex max-w-7xl items-center justify-between px-5 transition-all duration-300 ${scrolled ? "py-2" : "py-3.5"}`}>
-          <Link href="/" className="group flex shrink-0 items-center gap-3" aria-label="Beach City Lift home">
+        <div className={`mx-auto flex max-w-[90rem] items-center justify-between px-5 transition-all duration-300 ${scrolled ? "py-2" : "py-3.5"}`}>
+          <Link href="/" className="group flex items-center gap-3 xl:shrink-0" aria-label="Beach City Lift home">
             <span className="relative grid h-11 w-11 place-items-center rounded-xl bg-brand font-display text-xl font-extrabold text-white transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-110">
               BC
               <span className="absolute -bottom-1.5 -right-1.5 grid h-4 w-4 place-items-center rounded bg-sky-400 text-[9px] font-extrabold text-white ring-2 ring-white">L</span>
             </span>
             <span className="font-display leading-none">
               <span className="block text-xl font-extrabold uppercase tracking-wide text-navy-900">Beach City Lift</span>
-              <span className="block whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.28em] text-sky-500">Forklift Sales · Service · Rentals</span>
+              <span className="block text-[10px] xl:whitespace-nowrap font-semibold uppercase tracking-[0.28em] text-sky-500">Forklift Sales · Service · Rentals</span>
             </span>
           </Link>
 
@@ -108,7 +108,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             <Link
               href="/contact"
-              className="animate-pulse-ring hidden shrink-0 items-center gap-1 whitespace-nowrap rounded-lg bg-brand px-5 py-2.5 text-sm font-bold text-white shadow-md transition hover:bg-brand-dark sm:inline-flex"
+              className="animate-pulse-ring hidden shrink-0 items-center gap-1 whitespace-nowrap rounded-lg bg-brand px-5 py-2.5 text-sm font-bold text-white shadow-md transition hover:bg-brand-dark sm:inline-flex xl:hidden 2xl:inline-flex"
             >
               Request Quote <ChevronRight size={16} />
             </Link>
